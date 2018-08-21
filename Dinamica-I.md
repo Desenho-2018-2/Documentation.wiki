@@ -25,15 +25,15 @@
  * O Backend será feito em java, usando [Spring Boot](https://spring.io/projects/spring-boot), e será adotada a arquitetura de [microservice](https://smartbear.com/learn/api-design/what-are-microservices/).
  * Das ferramentas e tecnologias que serão usadas, pode-se inicialmente listar:
 
-     Docker para criação de container
+    1. Docker para criação de container
 
  ![](./image/docker.png)
 
-    + Jenkins para continuous integration continuous deployment
+    2. Jenkins para continuous integration continuous deployment
 
  ![](./image/jenkins.png)
 
-    + IDEs:
+    3. IDEs:
 
     Eclipse
 
@@ -42,15 +42,15 @@
     Intellij
 ![](./image/intellij.png)
 
-    +  Apache Maven para Gerenciamento de dependêcias
+    4.  Apache Maven para Gerenciamento de dependêcias
 
 ![](./image/maven.png)
 
-    + Spring boot para desenvolvimento de micro-serviços
+    5. Spring boot para desenvolvimento de micro-serviços
 
 ![](./image/spring-boot.png)
 
-    + GitHub para controle de versão.
+    6. GitHub para controle de versão.
 
 ![](./image/github.png)
 
