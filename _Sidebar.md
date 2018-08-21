@@ -1,9 +1,6 @@
 🍔
 
-#### Dinâmica I
+#### Dinâmicas
 
-#### Dinâmica II
+* [Dinâmica I](Dinamica-I)
 
-#### Dinâmica III
-
-#### Etc.
