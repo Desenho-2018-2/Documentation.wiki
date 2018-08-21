@@ -27,7 +27,7 @@
 
     1. Docker para criação de container
 
- ![dsa](/images/docker.png)
+ ![dsa](/image/docker.png)
 
     2. Jenkins para continuous integration continuous deployment
 
