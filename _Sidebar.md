@@ -2,5 +2,5 @@
 
 #### Dinâmicas
 
-* [Dinâmica I](Dinamica I)
+* [Dinâmica I](Dinamica-I)
 
