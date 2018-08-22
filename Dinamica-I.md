@@ -21,7 +21,7 @@
 
 ## Levantamentos
 
- * Por votação de todos, decidiu-se que o tema do projeto será um WebSite para **gerenciamento de pedidos em de bares, restaurantes e lanchonetes**.
+ * Por votação de todos, decidiu-se que o tema do projeto será um WebSite para **gerenciamento de pedidos em bares, restaurantes e lanchonetes**.
  * Para o projeto, serão desenvolvimentos dois frameworks: Backend e Frontend. 
  * O Backend será feito em java, usando [Spring Boot](https://spring.io/projects/spring-boot), e será adotada a arquitetura de [microservice](https://smartbear.com/learn/api-design/what-are-microservices/).
  * Das ferramentas e tecnologias que serão usadas, pode-se inicialmente listar:
