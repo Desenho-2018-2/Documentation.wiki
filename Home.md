@@ -5,7 +5,7 @@
 |Nome|E-mail|GitHub|
 |----|------|------|
 |Amanda Vieira Pires|amandoca_779@hotmail.com|[@pAmanda](https://github.com/pAmanda)|
-|Cléber Castro Júnior|X|[@cjjcastro](https://github.com/cjjcastro)|
+|Cléber Castro Júnior|cjj.castro3@gmail.com|[@cjjcastro](https://github.com/cjjcastro)|
 |Felipe Borges|X|[@Bumbleblo](https://github.com/Bumbleblo)|
 |Filipe Dias Soares Lima|filipedias1708@gmail.com|[@filypsdias](https://github.com/filypsdias)|
 |Gustavo Barbosa Carvalho|gustavocarvalho1002@gmail.com|[@gustavocarvalho1002](https://github.com/gustavocarvalho1002)|
