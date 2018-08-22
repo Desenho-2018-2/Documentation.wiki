@@ -2,6 +2,8 @@
 
 * [Dinâmica I](Dinamica-I)
 
+******
+
 #### Elicitação de Requisitos 🍟
     
 * Pré-ratreabilidade
@@ -17,27 +19,27 @@
 
 * Priorização:
 
-    + [First Things First](first-things)
-    + [Moscow](moscow)
+    + [First Things First](First-Things-First)
+    + [Moscow](Moscow)
 
 * Modelagem:
 
-    + [Elicitação de caso de uso](elicitacao-caso-de-uso)
-    + [Diagrama de caso de uso](diagrama-caso-de-uso)
-    + [Backlog](backlog)
-    + [NRF](nfr)
+    + [Elicitação de caso de uso](Especificacao-de-caso-de-uso)
+    + [Diagrama de caso de uso](Diagramas-de-caso-de-uso)
+    + [Product Backlog](Product-Backlog)
+    + [NRF](NFR)
 
 * Análise:
 
-    + [Inspeção](inspecao)
+    + [Inspeção](Inspecao)
 
 
 * Pós-ratreabilidade:
 
-    + [Matriz de pós-rastreabilidade](matriz)
+    + [Matriz de pós-rastreabilidade](Matriz-Pos-Rastreabilidade)
 
 ******
 
-### Atas ☕
+#### Atas ☕
 
 * [21-08-2018](Ata I)

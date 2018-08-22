@@ -3,7 +3,7 @@
 * Onde: Hangouts
 * Início: 22h00
 * Fim: 23h30
-* Participantes:
+
 
 |Participante|Presença|
 |------------|--------|
@@ -18,37 +18,40 @@
 
 ### Levantamentos
 
-* Foram discutidos requisitos acerca do projeto que será feito, **gerenciamento de pedidos em bares, restaurantes e lanchonetes**.
-* Decidiram-se que haverá um treinamento ministrado pelo Felipe Borges junto com a Amanda em 25/08/2018, às 14h na FGA.
-* Didiviram-se tarefas sobre o levantamento de requisitos do projeto, que consiste na primeira etapa. Para cada módulo dessa etapa, escolheram-se documentos e seus autores, como abaixo:
 
-    1. Pré-rastreabilidade:
+* Foram discutidos requisitos acerca do projeto que será feito, <strong>gerenciamento de pedidos em bares, restaurantes e lanchonetes</strong>.
+* Decidiram-se que haverá um treinamento ministrado pelo Felipe Borges junto com a Amanda em 25/08/2018, às 14h na FGA.
+* Dividiram-se tarefas sobre o levantamento de requisitos do projeto, que consiste na primeira etapa. Para cada módulo dessa etapa, escolheram-se documentos e seus autores, como abaixo:
+
+
+
+    ## 🍔 1. Pré-rastreabilidade:
 
         + Rich Picture: Cléber Júnior
     
-    2. Elicitação:
+    ## 🍕 2. Elicitação:
 
         + Storytelling: Filipe Lima
         + Entrevista: Amanda Pires
         + Plano de elicitação: Felipe Borges
         + 5W2H: Filipe Lima
 
-    3. Priorização:
+    ## 🌭 3. Priorização:
 
         + First Things First: Mateus Nóbrega
         + Moscow: Amanda Pires
 
-    4. Modelagem:
+    ## 🍟 4. Modelagem:
 
-        + Elicitação e Diagrama de caso de uso: Gustavo Carvalho e Ramon Sales
+        + Especificação e Diagrama de caso de uso: Gustavo Carvalho e Ramon Sales
         + Backlog: Equipe
         + NRF: Equipe
 
-    5. Análise:
+    ## 🥙 5. Análise:
 
         + Inspeção: Matheus Henrique
 
 
-    6. Pós-ratreabilidade:
+    ## 🥐 6. Pós-ratreabilidade:
 
         + Matriz de pós-rastreabilidade: Equipe
