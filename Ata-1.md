@@ -52,6 +52,6 @@
         + Inspeção: Matheus Henrique
 
 
-    ## 🥐 6. Pós-ratreabilidade:
+    ## 🥐 6. Pós-rastreabilidade:
 
         + Matriz de pós-rastreabilidade: Equipe
