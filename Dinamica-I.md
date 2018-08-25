@@ -66,7 +66,7 @@
 
  * ## Arquitetura do projeto:
 
-        OBS: Colocar imagem aqui.
+ <img src="./image/Arquitetura.png" width=500px></img>
 
  * ## [Documento de Visão]()
  * ## [5W2H](https://github.com/Desenho-2018-2/Documents/wiki/5W2H)
