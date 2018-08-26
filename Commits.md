@@ -1,16 +1,16 @@
-# Política de Contribuições
-
-
-## Como contribuir?
+# Como contribuir?
 
 ### Reportando um Bug
 
-* Esse projeto segue um padrão de [_Issues_](). Caso algum bug venha a ser localizado, esclareça o problema nas _Issues_ do projeto. As issues encontradas devem ser esclarecidas em inglês e marcadas com a tag _(label)_ __bug__ .
+* Esse projeto segue um padrão de [_Issues_](https://github.com/Desenho-2018-2/Documents/issues/). Caso algum bug venha a ser localizado, esclareça o problema nas _Issues_ do projeto. As issues encontradas devem ser esclarecidas em inglês e marcadas com a tag _(label)_ __bug__ .
 
+### Montando uma Issue
+
+* O padrão de montagem de Issue pode ser encontrado [aqui](Issue)
 
 ### Adicionando e/ou modificando alguma funcionalidade
 
-* Após realizadas as mudanças, as alterações devem ser submetidas através de [_Pull Requests_](https://github.com/Desenho-2018-2/Documents/compare). Os Pull Requests devem seguir o template disponível em: [_Pull Requests Template_]().
+* Após realizadas as mudanças, as alterações devem ser submetidas através de [_Pull Requests_](https://github.com/Desenho-2018-2/Documents/compare). Os Pull Requests devem seguir o template disponível em: [_Pull Requests Template_](PullRequest).
 
 
 # Padrão de _Commit_
@@ -20,19 +20,23 @@
 * A mensagem dos _commits_ devem esclarecer o que a alteração descreve
 
 * Para enviar um commit feito através de pareamento, siga o comando:
-```
-    $ git commit -s 
-    $ CommitMessage
-    $ Co-authored-by: user.name <user.email> 
+
+```console
+$ git commit -s 
+  <commitMessage>
+  Co-authored-by: user.name <user.email>  
 ```
 
 __Exemplo:__
 
-    $ git commit -s
+```console
+$ git commit -s
     Updating Login Page 
     Inserting Google and Facebook API
 
-    Co-authored-by: Gustavo Carvalho <gustavocarvalho1002@gmail.com> 
+    Co-authored-by: Gustavo Carvalho
+    <gustavocarvalho1002@gmail.com> 
+```
 
 # Política de _Branchs_
 

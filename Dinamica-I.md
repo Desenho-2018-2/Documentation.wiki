@@ -29,44 +29,44 @@
 
         1. Docker para criação de container
 
- <img src="./image/docker.png" width=500px></img>
+ <img src="./image/docker.png" width=500px>
 
         2. Jenkins para continuous integration continuous deployment
 
- <img src="./image/jenkins.png" width=500px></img>
+ <img src="./image/jenkins.png" width=500px>
 
         3. IDEs:
 
         Eclipse
 
- <img src="./image/eclipse.png" width=500px></img>
+ <img src="./image/eclipse.png" width=500px>
 
      Intellij
 
- <img src="./image/intellij.png" width=500px></img>
+ <img src="./image/intellij.png" width=500px>
 
         4.  Apache Maven para Gerenciamento de dependêcias
 
- <img src="./image/maven.png" width=500px></img>
+ <img src="./image/maven.png" width=500px>
 
         5. SpringBoot para desenvolvimento de micro-serviços
 
- <img src="./image/spring-boot.png" width=500px></img>
+ <img src="./image/spring-boot.png" width=500px>
 
         6. VueJS para desenvolvimento de FrontEnd
 
-<img src="./image/vue.png" width=300px></img>
+<img src="./image/vue.png" width=300px>
 
         7. GitHub para controle de versão.
 
- <img src="./image/github.png" width=500px></img>
+ <img src="./image/github.png" width=500px>
 
 
 ## Artefatos
 
  * ## Arquitetura do projeto:
 
- <img src="./image/Arquitetura.png" width=500px></img>
+ <img src="./image/Arquitetura.png" width=500px>
 
  * ## [Documento de Visão]()
  * ## [5W2H](https://github.com/Desenho-2018-2/Documents/wiki/5W2H)
