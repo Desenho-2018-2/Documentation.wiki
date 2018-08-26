@@ -66,12 +66,16 @@
 
  * ## Arquitetura do projeto:
 
- <img src="./image/Arquitetura.png" width=500px>
+ <img src="./image/Arquitetura.png" width=1500px>
 
- * ## [Documento de Visão]()
- * ## [5W2H](https://github.com/Desenho-2018-2/Documents/wiki/5W2H)
- * ## [Diagrama Causa - Efeito]()
- * ## [RichPicture's]()
+ * ## Documento de Visão
+    * Disponível [aqui]()
+ * ## 5W2H
+    * Disponível [aqui](https://github.com/Desenho-2018-2/Documents/wiki/5W2H)
+ * ## Diagrama Causa - Efeito
+    * Disponível [aqui]()
+ * ## RichPicture's
+    * Disponível [aqui]()
  
 
 
