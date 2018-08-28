@@ -1,16 +1,40 @@
 # Dinâmicas 🍔 
 ________
+## [[Dinâmica I| Dinamica-I]]
 
-##  [Dinâmica I](Dinamica-I)
-* [5W2H](5W2H)
-##  [Dinâmica II](Dinamica-II)
-##  [Dinâmica III](Dinamica-III)
-##  [Dinâmica IV](Dinamica-IV)
-##  [Dinâmica V](Dinamica-V)
+**Pré-rastreabilidade**
+* [[RichPicture | richpricture]]
+
+**Elicitação**
+* [[Storytelling | storytelling]]
+* [[Interview | interview]]
+* [[ElicitationPlan | ElicitationPlan]]
+* [[5W2H | 5W2H]]
+
+**Priorização**
+* [[First-Things-First | first-things-first]]
+* [[MOSCOW | moscow ]]
+
+**Modelagem**
+* [[Use Case Diagram | use-case-diagram]]
+* [[Product Backlog | backlog]]
+* [[NRF | nfr]]
+
+**Análise**
+* [[Inspeção | inspecao]]
+
+**Pós-rastreabilidade**
+* [[Matriz de pós-rastreabilidade | traceability-matrix]]
+
+**
+
+## [[Dinâmica II | Dinamica-II]]
+## [[Dinâmica III | Dinamica-III]]
+## [[Dinâmica IV | Dinamica-IV]]
+## [[Dinâmica V | Dinamica-V ]]
 
 ******
-
 # Atas ☕
 
-* [21-08-2018](Ata-1)
-* [22-08-2018](Ata-2)
+* [[21-08-2018 | Ata-1]]
+* [[22-08-2018 | Ata-2]]
