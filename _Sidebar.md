@@ -18,7 +18,7 @@ ________
 **Modelagem**
 * [[Use Case Diagram | use-case-diagram]]
 * [[Product Backlog | backlog]]
-* [[NRF | nfr]]
+* [[NFR | nfr]]
 
 **Análise**
 * [[Inspeção | inspecao]]
