@@ -62,4 +62,4 @@ A entrevista proporcionou um amplo conhecimento dos requisitos do sistema. O esb
 
 <img src="./image/esboco-stakeholder.jpeg" width=500px>
 
-[RichPicture do cliente digitalizado](./richpicture.md)
+[RichPicture do cliente digitalizado](https://raw.githubusercontent.com/wiki/Desenho-2018-2/Documentation/image/esboco-stakeholder.jpeg)
