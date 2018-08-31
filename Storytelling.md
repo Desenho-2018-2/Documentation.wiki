@@ -4,7 +4,7 @@
 
 # Storytelling
 
-![Storytelling](./Storytelling.png)
+![Storytelling](https://raw.githubusercontent.com/Desenho-2018-2/Documentation/master/images/Storytelling.png)
 
 _____
 
