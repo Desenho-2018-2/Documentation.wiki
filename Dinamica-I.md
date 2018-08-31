@@ -1,6 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|20/08/2018|0.1|Criação do Documento|Amanda Pires|
+|20/08/2018|0.1|Criação e desenvolvimento do Documento|Amanda Pires|
 |21/08/2018|0.2|Edição do Documento|Filipe Dias|
 
 ## Descrição
