@@ -22,17 +22,17 @@ Para apoiar na elicitação dos requisitos, uma **entrevista** com o **Stakehold
 
 3 - Quais são as funções principais dos trabalhadores do seu estabelecimento?
 
-    "Garçon, gerente, ajudante do caixa e conzinheiro. "
+    "Garçom, gerente, ajudante do caixa e cozinheiro. "
 
 4 - Desses funções, quais você deseja que seja auxilada com o sistema?
 
-    "Garçon, gerente e ajudante de caixa."
+    "Garçom, gerente e ajudante de caixa."
 
-5 - Por que o conzinheiro não precisa usar o sistema?
+5 - Por que o cozinheiro não precisa usar o sistema?
 
     "Pois é difíl encontrar cozinheiros que saibam mexer com tecnologias."
 
-6 - Quais as principais funções para o Garçon que você deseja que o sistema tenha?
+6 - Quais as principais funções para o Garçom que você deseja que o sistema tenha?
 
     "Ele deve abrir uma mesa, fazer um pedido para aquela mesa, entregar o pedido, solicitar o fechamento da conta, receber o dinheiro (ou passar o cartão) da conta e levar ao gerente."
 
