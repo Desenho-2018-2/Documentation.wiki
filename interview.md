@@ -58,10 +58,8 @@ Para apoiar na elicitação dos requisitos, uma **entrevista** com o **Stakehold
 
 ## Levantamentos
 
-    A entrevista proporcionou um amplo conhecimento dos requisitos do sistema. O esboço de um RichPicture inicial foi feito junto ao cliente.
+A entrevista proporcionou um amplo conhecimento dos requisitos do sistema. O esboço de um RichPicture inicial foi feito junto ao cliente.
 
 <img src="./image/esboco-stakeholder.jpeg" width=500px>
 
 [RichPicture do cliente digitalizado](./richpicture.md)
-
-
