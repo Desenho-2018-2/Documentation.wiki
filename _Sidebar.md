@@ -3,7 +3,7 @@ ________
 ## [[Dinâmica I| Dinamica-I]]
 
 **Pré-rastreabilidade**
-* [[RichPicture | richpricture]]
+* [[RichPicture | richpicture]]
 
 **Elicitação**
 * [[Storytelling | storytelling]]
