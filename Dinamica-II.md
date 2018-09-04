@@ -18,7 +18,7 @@
 |Mateus Nóbrega| ✔|
 |Matheus Henrique| ✔|
 |Ramon Silva Sales| ✔|
-|Rudimar| ✔|
+|Rudmar Rodrigues| ✔|
 
 ## Levantamentos
 
