@@ -12,3 +12,4 @@
 |<img src="https://avatars2.githubusercontent.com/u/13491922?s=460&v=4">|Mateus Nóbrega|mateusn@tuta.io|[@mateusnr](https://github.com/mateusnr)|
 |<img src="https://avatars3.githubusercontent.com/u/14009460?s=460&v=4">|Matheus Henrique|X|[@matheusherique](https://github.com/matheusherique)|
 |<img src="https://avatars3.githubusercontent.com/u/17547309?s=460&v=4">|Ramon Silva Sales|X|[@ramonsales](https://github.com/ramonsales)|
+|<img src="https://avatars3.githubusercontent.com/u/5304532?s=460&v=4">|Rudmar Rodrigues|rudmar_junior@hotmail.com|[@rudmar](https://github.com/Rudmar)|
