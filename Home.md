@@ -10,6 +10,6 @@
 |<img src="https://avatars0.githubusercontent.com/u/26889570?s=460&v=4">|Filipe Dias Soares Lima|filipedias1708@gmail.com|[@filypsdias](https://github.com/filypsdias)|
 |<img src="https://avatars3.githubusercontent.com/u/23438547?s=460&v=4">|Gustavo Barbosa Carvalho|gustavocarvalho1002@gmail.com|[@gustavocarvalho1002](https://github.com/gustavocarvalho1002)|
 |<img src="https://avatars2.githubusercontent.com/u/13491922?s=460&v=4">|Mateus Nóbrega|mateusn@tuta.io|[@mateusnr](https://github.com/mateusnr)|
-|<img src="https://avatars3.githubusercontent.com/u/14009460?s=460&v=4">|Matheus Henrique|X|[@matheusherique](https://github.com/matheusherique)|
+|<img src="https://avatars3.githubusercontent.com/u/14009460?s=460&v=4">|Matheus Henrique|matheus.bionicle@gmail.com|[@matheusherique](https://github.com/matheusherique)|
 |<img src="https://avatars3.githubusercontent.com/u/17547309?s=460&v=4">|Ramon Silva Sales|X|[@ramonsales](https://github.com/ramonsales)|
 |<img src="https://avatars3.githubusercontent.com/u/5304532?s=460&v=4">|Rudmar Rodrigues|rudmar_junior@hotmail.com|[@rudmar](https://github.com/Rudmar)|
