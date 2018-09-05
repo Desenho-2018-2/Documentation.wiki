@@ -30,6 +30,11 @@ ________
 ________
 
 ## [[Dinâmica II | Dinamica-II]]
+
+[[Abordagem | Abordagem]]
+
+[[Modelagem do Processo | ModelagemProcesso]] 
+
 ## [[Dinâmica III | Dinamica-III]]
 ## [[Dinâmica IV | Dinamica-IV]]
 ## [[Dinâmica V | Dinamica-V ]]
