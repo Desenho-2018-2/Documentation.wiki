@@ -4,6 +4,7 @@ ________
 
 **Pré-rastreabilidade**
 * [[RichPicture | richpicture]]
+* [[Diagrama de Ishikawa | ishikawa]]
 
 **Elicitação**
 * [[Storytelling | storytelling]]
