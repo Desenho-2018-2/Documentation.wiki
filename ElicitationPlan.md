@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |27/08/2018|0.1|Versão inicial do plano de elicitação|Felipe Borges|
-|31/08/2018|0.1|Adicionando descrição das fases de modelagem e priorização|Felipe Borges|
+|31/08/2018|0.1.1|Adicionando descrição das fases de modelagem e priorização|Felipe Borges|
 
 
 ## Plano de elicitação
@@ -70,9 +70,13 @@ ___
 ___
 ##### Inspeção
 
+Para análise da consistência geral dos nosso requisitos. A inspeção terá como objetivo avaliar se todos os requisitos estão contidos em todas as fases no processo de elaboração dos mesmos, ou seja, na prática esse documento trará a garantia de que requisitos encontrados no meio do processo de desenvolvimento estejam corretamente documentados.
+
 #### Pos-rastreabilidade
 ___
 ###### Matriz de pós-rastreabilidade
+
+A matriz de pós-rastreabilidade tem a intenção de mapear os requisitos às funcionalidades, esse documento tem como finalidade evidenciar a implementação dos requisitos em código.
 
 #### Referências
 
