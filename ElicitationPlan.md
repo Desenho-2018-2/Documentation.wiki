@@ -45,26 +45,26 @@ ___
 ___
 ###### First Things First
 
-<p>O intuito do *FTF* é auxiliar na priorização dos requisitos coletados na fase de elicitação¹. O *FTF* comparado com outros métodos tem uma metodologia mais definida e avaliar de forma sistemática a priorização dos requisitos do projeto. Sendo assim, o *FTF* terá o intuito de definir quais serão os requisitos *core* para cumprirmos na disciplina.</p>
+<p>O intuito do **FTF** é auxiliar na priorização dos requisitos coletados na fase de elicitação¹. O **FTF** comparado com outros métodos tem uma metodologia mais definida e avaliar de forma sistemática a priorização dos requisitos do projeto. Sendo assim, o **FTF* terá o intuito de definir quais serão os requisitos **core** para cumprirmos na disciplina.</p>
 
 ###### MOSCOW
 
-<p>O MOSCOW tem o objetivo de priorizar as funcionalidades que estão no senso comum dos *stakeholders*. Nesse projeto o objetivo do MOSCOW será trazer as funcionalidades que serão validadas pelo senso comum dos integrantes do projeto com uma influência dos *stakeholders* que serão consideradas a partir de outras documentação da fase de elicitação.</p>
+<p>O MOSCOW tem o objetivo de priorizar as funcionalidades que estão no senso comum dos **stakeholders**. Nesse projeto o objetivo do MOSCOW será trazer as funcionalidades que serão validadas pelo senso comum dos integrantes do projeto com uma influência dos **stakeholders** que serão consideradas a partir de outras documentação da fase de elicitação.</p>
 
 #### Modelagem
 ___
 
 ###### Diagrama de caso de usando
 
-<p>O diagrama de caso de uso será usado para mostrar quais as interações entre os usuários e as funcionlidades derivadas dos requisitos, além disso, mostrará a interação das funcionalidades e alguns fluxos de utilização.</p>
+<p>O diagrama de caso de uso será usado para mostrar quais as interações entre os usuários e as funcionalidades derivadas dos requisitos, além disso, mostrará a interação das funcionalidades e alguns fluxos de utilização.</p>
 
 ###### Backlog
 
-<p>O *Backlog* é a forma que escolhemos de implementar as funcionalidades, será usado tanto na pós-rastreabilidade para identificarmos possíveis falhas na análise de requisitos quanto para planejamento da rotina semanal da equipe.</p>
+<p>O **Backlog** é a forma que escolhemos de implementar as funcionalidades, será usado tanto na pós-rastreabilidade para identificarmos possíveis falhas na análise de requisitos quanto para planejamento da rotina semanal da equipe.</p>
 
 ###### NFR
 
-<p>O NFR é a forma que escolhemos para modelar os requisitos de não funcionais do software, em complemento com todos os métodos acima, o *NFR* é o artefato que completará a análise de requisitos</p>
+<p>O NFR é a forma que escolhemos para modelar os requisitos de não funcionais do software, em complemento com todos os métodos acima, o **NFR** é o artefato que completará a análise de requisitos</p>
 
 #### Análise
 ___
