@@ -5,10 +5,9 @@
 
 # Storytelling
 
-![Storytelling](https://raw.githubusercontent.com/Desenho-2018-2/Documentation/master/images/Storytelling.png)
+[![](https://raw.githubusercontent.com/Desenho-2018-2/Documentation/master/images/Storytelling.png)](https://raw.githubusercontent.com/Desenho-2018-2/Documentation/master/images/Storytelling.png)
 
-![Storytelling](./image/storytelling.png)
-
+[![](./image/storytelling.png)](./image/storytelling.png)
 _____
 
 ### 1. O que é Storytelling?
