@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor(es)|
 |--|--|--|--|
 |30/08/2018|0.1|Criação e desenvolvimento do documento|Filipe Dias|
-|09/09/2018|0.2||Adicionando um novo Storytelling|
+|09/09/2018|0.2|Adicionando um novo Storytelling|Amanda Pires|
 
 # Storytelling
 
