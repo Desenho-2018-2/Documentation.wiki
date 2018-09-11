@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor(es)|
 |--|--|---|--|
 |10/09/2018|0.1|Criação e elaboração do documento|Filipe Dias|
+|10/09/2018|0.1|Atualizando a descrição do problema|Cleber Castro|
 
 ## 1. Introdução
 
@@ -16,6 +17,7 @@ O documento de visão tem como objetivo definir as necessidades e recursos do Pr
 
 |||
 |--|--|
+|O Problema|Baixa eficiência no gerenciamento de comandas, no atendimendo e no controle finaceiro em restaurantes e bares|
 |O Problema|Estabelecimentos de restaurantes e bares oferecem serviço de má qualidade|
 |Pessoas afetadas|Público consumidor|
 |Impacto|Pessoas deixam de frequentar o local por conta do serviço prestado|
@@ -57,7 +59,7 @@ O documento de visão tem como objetivo definir as necessidades e recursos do Pr
 #### Quais são as causas do problema?
 
 <p align="justify">
-Bares e restaurantes sofrem com a má gestão de recursos financeiros (controle de gastos) e com o problema de gerenciamento de mesas e comandas. 
+Bares e restaurantes sofrem com a má gestão de recursos financeiros (controle de gastos) e com o problema de gerenciamento de mesas e comandas.
 
 #### Como ele está sendo resolvido agora?
 
@@ -74,4 +76,3 @@ Os interessados desejam uma solução que permita gerenciar de maneira mais prá
 
 <p align="justify">
 Espera-se que a aplicação seja suficiente para que o garçom possa criar pedidos, abrir/fechar mesas e agendar um pagamento de conta no caixa. Espera-se também que sejam geradas notificações na cozinha e/ou no bar para que os pedidos sejam atendidos de forma rápida e eficaz. Espera-se também que o Administrador possa ter acesso a informações vitais e exerça controle sobre o software.
-
