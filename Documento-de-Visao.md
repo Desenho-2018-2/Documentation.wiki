@@ -18,7 +18,6 @@ O documento de visão tem como objetivo definir as necessidades e recursos do Pr
 |||
 |--|--|
 |O Problema|Baixa eficiência no gerenciamento de comandas, no atendimendo e no controle finaceiro em restaurantes e bares|
-|O Problema|Estabelecimentos de restaurantes e bares oferecem serviço de má qualidade|
 |Pessoas afetadas|Público consumidor|
 |Impacto|Pessoas deixam de frequentar o local por conta do serviço prestado|
 |Possível Solução|Aplicação que pudesse gerir o sistema de comandas e fechamento de mesas de um restaurante
