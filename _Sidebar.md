@@ -19,6 +19,7 @@ ________
 * [[MOSCOW | moscow ]]
 
 **Modelagem**
+* [[Use Case Specification | use-case-specification]]
 * [[Use Case Diagram | use-case-diagram]]
 * [[Product Backlog | backlog]]
 * [[NFR | nfr]]
