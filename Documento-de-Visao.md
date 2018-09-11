@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor(es)|
 |--|--|---|--|
 |10/09/2018|0.1|Criação e elaboração do documento|Filipe Dias|
-|10/09/2018|0.1|Atualizando a descrição do problema|Cleber Castro|
+|10/09/2018|0.2|Atualizando a descrição do problema|Cleber Castro|
 
 ## 1. Introdução
 
