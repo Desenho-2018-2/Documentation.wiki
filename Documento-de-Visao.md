@@ -2,6 +2,7 @@
 |--|--|---|--|
 |10/09/2018|0.1|Criação e elaboração do documento|Filipe Dias|
 |10/09/2018|0.2|Atualizando a descrição do problema|Cleber Castro|
+|13/09/2018|0.3|Ajustes em tópicos importantes.|Amanda Pires|
 
 ## 1. Introdução
 
@@ -17,18 +18,18 @@ O documento de visão tem como objetivo definir as necessidades e recursos do Pr
 
 |||
 |--|--|
-|O Problema|Baixa eficiência no gerenciamento de comandas, no atendimendo e no controle finaceiro em restaurantes e bares|
-|Pessoas afetadas|Público consumidor|
-|Impacto|Pessoas deixam de frequentar o local por conta do serviço prestado|
-|Possível Solução|Aplicação que pudesse gerir o sistema de comandas e fechamento de mesas de um restaurante
+|O Problema|Baixa eficiência no gerenciamento de comandas, no atendimendo e no controle finaceiro em restaurantes e bares.|
+|Pessoas afetadas|Público consumidor.|
+|Impacto|Pessoas deixam de frequentar o local por conta do serviço prestado e o dono do estabelecimento não tem o controle financeiro do mesmo.|
+|Possível Solução|Aplicação que pudesse gerir o sistema de comandas e fechamento de mesas de um restaurante para que seja feito um controle financeiro|
 
 ### 2.2 Sentença de Posição do Produto
 
 |||
 |--|--|
-|Para|Bares e restaurantes que sofrem com dificuldade no gerenciamento de comandas e fechamento de mesas|
-|PickEat|Aplicação que facilita o gerenciamento do restaurante|
-|Garante|Facilidade e praticidade no gerenciamento|
+|Para|Bares e restaurantes que sofrem com dificuldade no gerenciamento financeiro e de pedidos.|
+|PickEat|Aplicação que facilita o gerenciamento do restaurante.|
+|Garante|Facilidade e praticidade no gerenciamento.|
 
 ## 3. Descrições dos Envolvidos e Usuários
 ### 3.1 Resumo dos Envolvidos
@@ -51,7 +52,7 @@ O documento de visão tem como objetivo definir as necessidades e recursos do Pr
 |||- Fechar Mesas
 |||- Anotar Pedidos
 |Administrador|Funcionário da empresa que utiliza a plataforma para fiscalizar vendas e gerenciar controle financeiro|Cadastrar informações sobre o estabelecimento
-|||- Cadastrar manus
+|||- Cadastrar cardápido
 |||- Acompanhar vendas
 
 ### 3.3 Principais Necessidades dos Usuários ou dos Envolvidos
