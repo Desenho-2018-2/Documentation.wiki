@@ -1,10 +1,16 @@
 |Data|Descrição|Autor|
 |----|---------|-----|
 |14/09/2018|Criando o documento|[Cleber Castro](https://github.com/cjjcastro)|
+|15/09/2018|Inserindo a primeira versão do NFR|[Cleber Castro](https://github.com/cjjcastro)|
 
 
-# NFR
+# NFR Framework
 
+### Primeira versão do NFR
+
+![nfr primeira versão](artefacts/nfr/image/nfr1.jpg)
+
+[Clique para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho-2018-2/Documentation/artefacts/nfr/image/nfr1.jpg)
 _____
 
 ## 1. O que é NFR?
