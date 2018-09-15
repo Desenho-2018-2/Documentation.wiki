@@ -1,8 +1,8 @@
-|Data|Versão|Descrição|Autor|
-|----|------|---------|-----|
-|31/08/2018|0.1|Primeira versão do protótipo de papel|[Matheus Costa](https://github.com/matheusherique) e [Cleber Castro](https://github.com/cjjcastro)|
-|06/09/2018|0.2|Primeira versão do protótipo de alta fidelidade|[Matheus Costa](https://github.com/matheusherique) e [Cleber Castro](https://github.com/cjjcastro)|
-|09/09/2018|0.3|Inserindo telas do protótipo |[Matheus Costa](https://github.com/matheusherique) e [Cleber Castro](https://github.com/cjjcastro)|
+|Data|Descrição|Autor|
+|----|---------|-----|
+|31/08/2018|Primeira versão do protótipo de papel|[Matheus Costa](https://github.com/matheusherique) e [Cleber Castro](https://github.com/cjjcastro)|
+|06/09/2018|Primeira versão do protótipo de alta fidelidade|[Matheus Costa](https://github.com/matheusherique) e [Cleber Castro](https://github.com/cjjcastro)|
+|09/09/2018|Inserindo telas do protótipo |[Matheus Costa](https://github.com/matheusherique) e [Cleber Castro](https://github.com/cjjcastro)|
 
 # Protótipo
 
