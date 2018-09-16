@@ -4,12 +4,12 @@ ________
 
 **Pré-rastreabilidade**
 * [[RichPicture | richpicture]]
-* [[Diagrama de Ishikawa | ishikawa]]
+* [[Diagrama de Causa e Efeito | ishikawa]]
 
 **Elicitação**
 * [[Storytelling | storytelling]]
-* [[Interview | interview]]
-* [[ElicitationPlan | ElicitationPlan]]
+* [[Entrevista | interview]]
+* [[Plano de elicitação | ElicitationPlan]]
 * [[5W2H | 5W2H]]
 * [[ Protótipo | Prototipo ]]
 * [[ Documento de Visão | Documento-de-Visao ]]
@@ -19,8 +19,8 @@ ________
 * [[MOSCOW | moscow ]]
 
 **Modelagem**
-* [[Use Case Specification | use-case-specification]]
-* [[Use Case Diagram | use-case-diagram]]
+* [[Especificação de Caso de Uso | use-case-specification]]
+* [[Diagrama de caso de uso | use-case-diagram]]
 * [[Product Backlog | backlog]]
 * [[NFR | nfr]]
 
