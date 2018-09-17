@@ -23,7 +23,7 @@
 <XPD:REF name="DiagramOwner">oGSOuBxZxkCU3YO6d7Ku5wAA</XPD:REF>
 <XPD:OBJ name="DiagramView" type="UMLClassDiagramView" guid="FsPhXo3+T0iCZYkOlVyR4QAA">
 <XPD:REF name="Diagram">Ht91WW3DNUiPjSDrXkGPxgAA</XPD:REF>
-<XPD:ATTR name="#OwnedViews" type="integer">21</XPD:ATTR>
+<XPD:ATTR name="#OwnedViews" type="integer">25</XPD:ATTR>
 <XPD:OBJ name="OwnedViews[0]" type="UMLClassView" guid="OGF7U6WkyUu6NwEx9Qv35wAA">
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
@@ -106,21 +106,21 @@
 <XPD:REF name="Tail">6+ZA9hrmE0esE0Jyo1bfNgAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="wH9lUXbOsUKxxjCVMBAD9QAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">++</XPD:ATTR>
 <XPD:REF name="Model">rtUsxXiK6k+aKW3Owh/PFgAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="1EDMFeu8TUq+nSYXUXtpjgAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Make&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">rtUsxXiK6k+aKW3Owh/PFgAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="90mgHgKoYUi1c18wtd0EnQAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">rtUsxXiK6k+aKW3Owh/PFgAA</XPD:REF>
@@ -130,8 +130,8 @@
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
 <XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
-<XPD:ATTR name="Left" type="integer">700</XPD:ATTR>
-<XPD:ATTR name="Top" type="integer">188</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">824</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">164</XPD:ATTR>
 <XPD:ATTR name="Width" type="integer">140</XPD:ATTR>
 <XPD:ATTR name="Height" type="integer">52</XPD:ATTR>
 <XPD:ATTR name="StereotypeDisplay" type="UMLStereotypeDisplayKind">sdkNone</XPD:ATTR>
@@ -146,7 +146,7 @@
 <XPD:OBJ name="StereotypeLabel" type="LabelView" guid="xUZOb6AavEu9iktWcq/fCAAA">
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="LabelView" guid="N7zZNZKQK0G9z3hDNzXnaAAA">
-<XPD:ATTR name="Text" type="string">{Type = Administrar horario ..., Topic = Restaurante, Label = WeaklySatisficed}</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">{Type = Administrar horario ..., Topic = Restaurante, Label = Satisficed}</XPD:ATTR>
 </XPD:OBJ>
 </XPD:OBJ>
 <XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="N9GlN+buNEyFuomkFeIeqAAA">
@@ -166,27 +166,27 @@
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
 <XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
-<XPD:ATTR name="Points" type="Points">734,188;609,99</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">824,165;609,90</XPD:ATTR>
 <XPD:REF name="Model">EtZlimIP4EKh29qPvFQimAAA</XPD:REF>
 <XPD:REF name="Head">OGF7U6WkyUu6NwEx9Qv35wAA</XPD:REF>
 <XPD:REF name="Tail">M8mi5S5q5UKSJ3RjoDWV1gAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="vI2RS4h0MEeF5S49NXVxZwAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">+</XPD:ATTR>
 <XPD:REF name="Model">EtZlimIP4EKh29qPvFQimAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="ySEVCWtzdUGgaja1jaT00gAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Help&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">EtZlimIP4EKh29qPvFQimAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="B/ofG9XM0Ea4EWVvwKHxkwAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">EtZlimIP4EKh29qPvFQimAAA</XPD:REF>
@@ -196,8 +196,8 @@
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
 <XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
-<XPD:ATTR name="Left" type="integer">372</XPD:ATTR>
-<XPD:ATTR name="Top" type="integer">304</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">388</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">328</XPD:ATTR>
 <XPD:ATTR name="Width" type="integer">140</XPD:ATTR>
 <XPD:ATTR name="Height" type="integer">54</XPD:ATTR>
 <XPD:ATTR name="StereotypeDisplay" type="UMLStereotypeDisplayKind">sdkNone</XPD:ATTR>
@@ -232,27 +232,27 @@
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
 <XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
-<XPD:ATTR name="Points" type="Points">473,304;542,248</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">480,328;552,248</XPD:ATTR>
 <XPD:REF name="Model">Oi378Ws11EW7/EHJ0GxZmAAA</XPD:REF>
 <XPD:REF name="Head">6+ZA9hrmE0esE0Jyo1bfNgAA</XPD:REF>
 <XPD:REF name="Tail">8UvslQVY/0ucXCqMHkYvHwAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="zrCpdqyjy0iD7PSfvB1AowAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">+</XPD:ATTR>
 <XPD:REF name="Model">Oi378Ws11EW7/EHJ0GxZmAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="Wu3xNNScfEGtw79zCu/shgAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Help&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">Oi378Ws11EW7/EHJ0GxZmAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="JVCDnVwk2EGfTC9EZutc/QAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">Oi378Ws11EW7/EHJ0GxZmAAA</XPD:REF>
@@ -376,21 +376,21 @@
 <XPD:REF name="Tail">3fuoBGWPE02lUfrNqTvTgAAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="H5lJZ2m+wkeGWwhsJys4kgAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">+</XPD:ATTR>
 <XPD:REF name="Model">3HzJ3VOXAkmFjPW/wxNBRQAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="vWlfcRSLkkO6+4IbElPBlwAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Help&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">3HzJ3VOXAkmFjPW/wxNBRQAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="TRNOF1ZijESGvN9Ep6PPyAAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">3HzJ3VOXAkmFjPW/wxNBRQAA</XPD:REF>
@@ -406,21 +406,21 @@
 <XPD:REF name="Tail">onBE7NOq9U2r5VEmrSz1QAAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="4Kf1/Q0m8EGXqxC68AAkcQAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">+</XPD:ATTR>
 <XPD:REF name="Model">uNcoc5hGFU+KtO9Ug+W3/QAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="f3oDxl66MkubhpYAfKZbXAAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Help&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">uNcoc5hGFU+KtO9Ug+W3/QAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="1rr2eNOGYUSy2NChJhNv0gAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">uNcoc5hGFU+KtO9Ug+W3/QAA</XPD:REF>
@@ -436,21 +436,21 @@
 <XPD:REF name="Tail">Iraxh9AvIEOvwkm3HVI6dgAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="UA1ebk5fykeqN2en2NaiSwAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">+</XPD:ATTR>
 <XPD:REF name="Model">7g3cFnxXlECtmNvyEj/IdQAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="NjbaBRhON0yKCpL0gzbD3QAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Help&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">7g3cFnxXlECtmNvyEj/IdQAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="1Oy3t2pfm0aZZ2zMKcVV0AAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">7g3cFnxXlECtmNvyEj/IdQAA</XPD:REF>
@@ -460,7 +460,7 @@
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
 <XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
-<XPD:ATTR name="Left" type="integer">772</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">792</XPD:ATTR>
 <XPD:ATTR name="Top" type="integer">304</XPD:ATTR>
 <XPD:ATTR name="Width" type="integer">140</XPD:ATTR>
 <XPD:ATTR name="Height" type="integer">54</XPD:ATTR>
@@ -471,12 +471,12 @@
 <XPD:OBJ name="NameLabel" type="LabelView" guid="a1RILEYcZUq+M0b/NoDCVQAA">
 <XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
 <XPD:ATTR name="Width" type="integer">140</XPD:ATTR>
-<XPD:ATTR name="Text" type="string">Guardar os horários [Atendimento]</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Gerenciar horário [Atendimento]</XPD:ATTR>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="LabelView" guid="f65tGRpYX0CVQWKntL2qLwAA">
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="LabelView" guid="zLwxEjsEYEawIWkiVsAZ6gAA">
-<XPD:ATTR name="Text" type="string">{Type = Guardar os horários, Topic = Atendimento, Label = Satisficed}</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">{Type = Gerenciar horário, Topic = Atendimento, Label = Satisficed}</XPD:ATTR>
 </XPD:OBJ>
 </XPD:OBJ>
 <XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="DtmjO0oFME6GnBAR1P4CrwAA">
@@ -496,27 +496,27 @@
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
 <XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
-<XPD:ATTR name="Points" type="Points">825,304;785,239</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">867,304;887,215</XPD:ATTR>
 <XPD:REF name="Model">1ErCNUgmOkmWTSQt6N5UHwAA</XPD:REF>
 <XPD:REF name="Head">M8mi5S5q5UKSJ3RjoDWV1gAA</XPD:REF>
 <XPD:REF name="Tail">db0BfSPYuUuCfd2zPzBgRgAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="ugNAOs5YEUmrP9nueqCd2QAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">+</XPD:ATTR>
 <XPD:REF name="Model">1ErCNUgmOkmWTSQt6N5UHwAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="wjJFK+3F4kW6rwvlwiZoyQAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Help&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">1ErCNUgmOkmWTSQt6N5UHwAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="6wOLjE13cUOVCxZ0sHohLgAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">1ErCNUgmOkmWTSQt6N5UHwAA</XPD:REF>
@@ -568,21 +568,21 @@
 <XPD:REF name="Tail">nh4+8aDH60G/aYBmZvTD2AAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="o/3r9dZSMkO35n4T0hz+1gAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">+</XPD:ATTR>
 <XPD:REF name="Model">Osuj0C883EOZqRq4aliuyAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="yFvfn1wHI0mL5+yoaXQ7FQAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Help&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">Osuj0C883EOZqRq4aliuyAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="s76/8R5XOEWKawhPJPAr9wAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">Osuj0C883EOZqRq4aliuyAAA</XPD:REF>
@@ -634,21 +634,21 @@
 <XPD:REF name="Tail">XJmZy6aYzU233eeiSS9k1QAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="KWsdwP1vGU64KECzAP/dEQAA">
 <XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">++</XPD:ATTR>
 <XPD:REF name="Model">6Cth8UTeCEaURhoMWMIEnAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="5p6LTwHgk0aYxIx1txRGtwAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Make&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">6Cth8UTeCEaURhoMWMIEnAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="JNonhE00AUeUF9H0TqwIbAAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">6Cth8UTeCEaURhoMWMIEnAAA</XPD:REF>
@@ -658,8 +658,8 @@
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
 <XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
-<XPD:ATTR name="Left" type="integer">272</XPD:ATTR>
-<XPD:ATTR name="Top" type="integer">312</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">284</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">308</XPD:ATTR>
 <XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
 <XPD:ATTR name="Height" type="integer">54</XPD:ATTR>
 <XPD:ATTR name="StereotypeDisplay" type="UMLStereotypeDisplayKind">sdkNone</XPD:ATTR>
@@ -694,35 +694,167 @@
 <XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
 <XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
 <XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
-<XPD:ATTR name="Points" type="Points">321,327;532,237</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">333,323;532,237</XPD:ATTR>
 <XPD:REF name="Model">mjSz9/UQbEaH3vuWnfzmpgAA</XPD:REF>
 <XPD:REF name="Head">6+ZA9hrmE0esE0Jyo1bfNgAA</XPD:REF>
 <XPD:REF name="Tail">A+GLiXUO0keEbY+DO6Xb1gAA</XPD:REF>
 <XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="myNg7Y9l+E6j4woVLlOjxwAA">
 <XPD:ATTR name="FontColor" type="string">clRed</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">_</XPD:ATTR>
 <XPD:REF name="Model">mjSz9/UQbEaH3vuWnfzmpgAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="lChzY1a7VkWPKporB4+zQAAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">&lt;&lt;Hurt&gt;&gt;</XPD:ATTR>
 <XPD:REF name="Model">mjSz9/UQbEaH3vuWnfzmpgAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="oE6O+C2L8keJdMGR9rVLIQAA">
 <XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
-<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
 <XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
 <XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
 <XPD:REF name="Model">mjSz9/UQbEaH3vuWnfzmpgAA</XPD:REF>
 </XPD:OBJ>
 </XPD:OBJ>
+<XPD:OBJ name="OwnedViews[21]" type="UMLClassView" guid="0L6dcJeu00ahVggJ+kKS+AAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">380</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">416</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">140</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">54</XPD:ATTR>
+<XPD:ATTR name="StereotypeDisplay" type="UMLStereotypeDisplayKind">sdkNone</XPD:ATTR>
+<XPD:ATTR name="WordWrap" type="boolean">True</XPD:ATTR>
+<XPD:REF name="Model">W2QE2DMsw0ivlyqipIH2CgAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="v31J/JtKr0qPjOimSxGllwAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="oM9GKo9GBUWRNj+sdUaGEQAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">140</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Informar apenas pratos em estoque</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="so6yiqGJ806o6DlDQt/LWgAA">
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="DCWN9d18ZkaZZqdgQQvXtgAA">
+<XPD:ATTR name="Text" type="string">{Type = Informar apenas prat..., Label = Satisficed}</XPD:ATTR>
 </XPD:OBJ>
 </XPD:OBJ>
-<XPD:ATTR name="#OwnedElements" type="integer">34</XPD:ATTR>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="bUYmCt/qEUCfvG3MolyedgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">W2QE2DMsw0ivlyqipIH2CgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="jGfTh1Oyyk+xCUUhhorAZQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">W2QE2DMsw0ivlyqipIH2CgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="5OrbCJBlQEOXzfjkxSOXXwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">W2QE2DMsw0ivlyqipIH2CgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[22]" type="UMLDependencyView" guid="K2MntxdnVk+uZ9EgXD5OpwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">483,416;556,360</XPD:ATTR>
+<XPD:REF name="Model">SyZmFHnWS0iUDTvOw3rIzgAA</XPD:REF>
+<XPD:REF name="Head">3fuoBGWPE02lUfrNqTvTgAAA</XPD:REF>
+<XPD:REF name="Tail">0L6dcJeu00ahVggJ+kKS+AAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="IqabzLWdf06cUs4siIKwswAA">
+<XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">+</XPD:ATTR>
+<XPD:REF name="Model">SyZmFHnWS0iUDTvOw3rIzgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="n8ox3LdUZ0OzMilma8fflgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">15707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">&lt;&lt;Help&gt;&gt;</XPD:ATTR>
+<XPD:REF name="Model">SyZmFHnWS0iUDTvOw3rIzgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="TK44UhqGEkOgSww1eimoZgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-15707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
+<XPD:REF name="Model">SyZmFHnWS0iUDTvOw3rIzgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[23]" type="UMLClassView" guid="2QXn87agCkGsgm3oFR0COwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">960</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">288</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">140</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">54</XPD:ATTR>
+<XPD:ATTR name="StereotypeDisplay" type="UMLStereotypeDisplayKind">sdkNone</XPD:ATTR>
+<XPD:ATTR name="WordWrap" type="boolean">True</XPD:ATTR>
+<XPD:REF name="Model">mlbn9BvHrEiVMS9zHdrHJwAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="x6mxEqiKckakya6zsciuHAAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="5fZ04SLW30ytp+1Xv4QWKgAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">140</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Gerenciar horário de trabalho [Garçom]</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="6FDme2pIDkqqCm8MbWFuRwAA">
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="GhLfQ9rIBkawtFyJYXCk9wAA">
+<XPD:ATTR name="Text" type="string">{Label = Satisficed, Type = Gerenciar horário de..., Topic = Garçom}</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="5yf1yWtZ9kGqz2kcD2Ep3gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">mlbn9BvHrEiVMS9zHdrHJwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="gd/NJFWfqUepECd0DbHrygAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">mlbn9BvHrEiVMS9zHdrHJwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="9RLlZvPqoUWzV836TotXuAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">mlbn9BvHrEiVMS9zHdrHJwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[24]" type="UMLDependencyView" guid="ldnudwxHtUChC6oWwt/GnwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="ShowExtendedNotation" type="boolean">True</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">1001,288;921,215</XPD:ATTR>
+<XPD:REF name="Model">4hEQRhnZokqLZ8/RSI684QAA</XPD:REF>
+<XPD:REF name="Head">M8mi5S5q5UKSJ3RjoDWV1gAA</XPD:REF>
+<XPD:REF name="Tail">2QXn87agCkGsgm3oFR0COwAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="trrBCnSl7ke66dVUU25fqwAA">
+<XPD:ATTR name="FontColor" type="string">clGreen</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">++</XPD:ATTR>
+<XPD:REF name="Model">4hEQRhnZokqLZ8/RSI684QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="UuGdzv8yEk239s5YGMRnrAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">&lt;&lt;Make&gt;&gt;</XPD:ATTR>
+<XPD:REF name="Model">4hEQRhnZokqLZ8/RSI684QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="pSUuWQ9BAEKjNg+9PtkB/AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">{Label = Satisficed}</XPD:ATTR>
+<XPD:REF name="Model">4hEQRhnZokqLZ8/RSI684QAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#OwnedElements" type="integer">38</XPD:ATTR>
 <XPD:OBJ name="OwnedElements[0]" type="UMLClass" guid="1O2VAUndOEyPfZVbV+/eaAAA">
 <XPD:ATTR name="Name" type="string">Lim, Heejin</XPD:ATTR>
 <XPD:ATTR name="StereotypeProfile" type="string">RE</XPD:ATTR>
@@ -1041,13 +1173,14 @@
 <XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
 <XPD:ATTR name="TagDefinitionSetName" type="string">Proposition</XPD:ATTR>
 <XPD:ATTR name="Name" type="string">Label</XPD:ATTR>
-<XPD:ATTR name="DataValue" type="string">WeaklySatisficed</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Satisficed</XPD:ATTR>
 <XPD:REF name="TaggedModel">7BvrDmgtP0qUbv2e26m9ZAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:ATTR name="#ClientDependencies" type="integer">1</XPD:ATTR>
 <XPD:REF name="ClientDependencies[0]">EtZlimIP4EKh29qPvFQimAAA</XPD:REF>
-<XPD:ATTR name="#SupplierDependencies" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="#SupplierDependencies" type="integer">2</XPD:ATTR>
 <XPD:REF name="SupplierDependencies[0]">1ErCNUgmOkmWTSQt6N5UHwAA</XPD:REF>
+<XPD:REF name="SupplierDependencies[1]">4hEQRhnZokqLZ8/RSI684QAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="OwnedElements[17]" type="UMLDependency" guid="EtZlimIP4EKh29qPvFQimAAA">
 <XPD:ATTR name="StereotypeProfile" type="string">RE</XPD:ATTR>
@@ -1221,9 +1354,10 @@
 </XPD:OBJ>
 <XPD:ATTR name="#ClientDependencies" type="integer">1</XPD:ATTR>
 <XPD:REF name="ClientDependencies[0]">3HzJ3VOXAkmFjPW/wxNBRQAA</XPD:REF>
-<XPD:ATTR name="#SupplierDependencies" type="integer">2</XPD:ATTR>
+<XPD:ATTR name="#SupplierDependencies" type="integer">3</XPD:ATTR>
 <XPD:REF name="SupplierDependencies[0]">uNcoc5hGFU+KtO9Ug+W3/QAA</XPD:REF>
 <XPD:REF name="SupplierDependencies[1]">7g3cFnxXlECtmNvyEj/IdQAA</XPD:REF>
+<XPD:REF name="SupplierDependencies[2]">SyZmFHnWS0iUDTvOw3rIzgAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="OwnedElements[23]" type="UMLDependency" guid="3HzJ3VOXAkmFjPW/wxNBRQAA">
 <XPD:ATTR name="StereotypeProfile" type="string">RE</XPD:ATTR>
@@ -1300,7 +1434,7 @@
 <XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
 <XPD:ATTR name="TagDefinitionSetName" type="string">Softgoal</XPD:ATTR>
 <XPD:ATTR name="Name" type="string">Type</XPD:ATTR>
-<XPD:ATTR name="DataValue" type="string">Guardar os horários</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Gerenciar horário</XPD:ATTR>
 <XPD:REF name="TaggedModel">LNmVmmBerU+0CVPvB6Q4mAAA</XPD:REF>
 </XPD:OBJ>
 <XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="14HYvsVww06X9N3iwnWHpwAA">
@@ -1498,6 +1632,109 @@
 <XPD:ATTR name="Name" type="string">Label</XPD:ATTR>
 <XPD:ATTR name="DataValue" type="string">Satisficed</XPD:ATTR>
 <XPD:REF name="TaggedModel">mjSz9/UQbEaH3vuWnfzmpgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[34]" type="UMLClass" guid="W2QE2DMsw0ivlyqipIH2CgAA">
+<XPD:ATTR name="Name" type="string">Kum, Deukkyu1</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">OperationalizingSoftgoal</XPD:ATTR>
+<XPD:REF name="Namespace">oGSOuBxZxkCU3YO6d7Ku5wAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">0L6dcJeu00ahVggJ+kKS+AAA</XPD:REF>
+<XPD:REF name="Views[1]">bUYmCt/qEUCfvG3MolyedgAA</XPD:REF>
+<XPD:REF name="Views[2]">jGfTh1Oyyk+xCUUhhorAZQAA</XPD:REF>
+<XPD:REF name="Views[3]">5OrbCJBlQEOXzfjkxSOXXwAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="2tjoXAjbb0iorWSs/JcFHQAA">
+<XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">Softgoal</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">Type</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Informar apenas pratos em estoque</XPD:ATTR>
+<XPD:REF name="TaggedModel">W2QE2DMsw0ivlyqipIH2CgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="qfBvfprWV0qAYtjd+DT3kAAA">
+<XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">Proposition</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">Label</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Satisficed</XPD:ATTR>
+<XPD:REF name="TaggedModel">W2QE2DMsw0ivlyqipIH2CgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:ATTR name="#ClientDependencies" type="integer">1</XPD:ATTR>
+<XPD:REF name="ClientDependencies[0]">SyZmFHnWS0iUDTvOw3rIzgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[35]" type="UMLDependency" guid="SyZmFHnWS0iUDTvOw3rIzgAA">
+<XPD:ATTR name="StereotypeProfile" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">Help</XPD:ATTR>
+<XPD:REF name="Namespace">oGSOuBxZxkCU3YO6d7Ku5wAA</XPD:REF>
+<XPD:REF name="Client">W2QE2DMsw0ivlyqipIH2CgAA</XPD:REF>
+<XPD:REF name="Supplier">DB5yGI7bUkKUYHEvpueTtwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">K2MntxdnVk+uZ9EgXD5OpwAA</XPD:REF>
+<XPD:REF name="Views[1]">IqabzLWdf06cUs4siIKwswAA</XPD:REF>
+<XPD:REF name="Views[2]">n8ox3LdUZ0OzMilma8fflgAA</XPD:REF>
+<XPD:REF name="Views[3]">TK44UhqGEkOgSww1eimoZgAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="XrO+WTx53UyhmwQa37H+2wAA">
+<XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">Proposition</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">Label</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Satisficed</XPD:ATTR>
+<XPD:REF name="TaggedModel">SyZmFHnWS0iUDTvOw3rIzgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[36]" type="UMLClass" guid="mlbn9BvHrEiVMS9zHdrHJwAA">
+<XPD:ATTR name="Name" type="string">Kum, Deukkyu2</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">OperationalizingSoftgoal</XPD:ATTR>
+<XPD:REF name="Namespace">oGSOuBxZxkCU3YO6d7Ku5wAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">2QXn87agCkGsgm3oFR0COwAA</XPD:REF>
+<XPD:REF name="Views[1]">5yf1yWtZ9kGqz2kcD2Ep3gAA</XPD:REF>
+<XPD:REF name="Views[2]">gd/NJFWfqUepECd0DbHrygAA</XPD:REF>
+<XPD:REF name="Views[3]">9RLlZvPqoUWzV836TotXuAAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="M8hHfQ9DwU2ooJiBH/JhOwAA">
+<XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">Proposition</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">Label</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Satisficed</XPD:ATTR>
+<XPD:REF name="TaggedModel">mlbn9BvHrEiVMS9zHdrHJwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[1]" type="TaggedValue" guid="S+PnZ1GMS0ulVKu9PF7QDAAA">
+<XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">Softgoal</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">Type</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Gerenciar horário de trabalho</XPD:ATTR>
+<XPD:REF name="TaggedModel">mlbn9BvHrEiVMS9zHdrHJwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TaggedValues[2]" type="TaggedValue" guid="iaqGmgBRKUCbyZgATbN6NQAA">
+<XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">Softgoal</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">Topic</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Garçom</XPD:ATTR>
+<XPD:REF name="TaggedModel">mlbn9BvHrEiVMS9zHdrHJwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:ATTR name="#ClientDependencies" type="integer">1</XPD:ATTR>
+<XPD:REF name="ClientDependencies[0]">4hEQRhnZokqLZ8/RSI684QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[37]" type="UMLDependency" guid="4hEQRhnZokqLZ8/RSI684QAA">
+<XPD:ATTR name="StereotypeProfile" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">Make</XPD:ATTR>
+<XPD:REF name="Namespace">oGSOuBxZxkCU3YO6d7Ku5wAA</XPD:REF>
+<XPD:REF name="Client">mlbn9BvHrEiVMS9zHdrHJwAA</XPD:REF>
+<XPD:REF name="Supplier">7BvrDmgtP0qUbv2e26m9ZAAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">ldnudwxHtUChC6oWwt/GnwAA</XPD:REF>
+<XPD:REF name="Views[1]">trrBCnSl7ke66dVUU25fqwAA</XPD:REF>
+<XPD:REF name="Views[2]">UuGdzv8yEk239s5YGMRnrAAA</XPD:REF>
+<XPD:REF name="Views[3]">pSUuWQ9BAEKjNg+9PtkB/AAA</XPD:REF>
+<XPD:ATTR name="#TaggedValues" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="TaggedValues[0]" type="TaggedValue" guid="DUXRVmaeyECwv9sIyX6d3AAA">
+<XPD:ATTR name="ProfileName" type="string">RE</XPD:ATTR>
+<XPD:ATTR name="TagDefinitionSetName" type="string">Proposition</XPD:ATTR>
+<XPD:ATTR name="Name" type="string">Label</XPD:ATTR>
+<XPD:ATTR name="DataValue" type="string">Satisficed</XPD:ATTR>
+<XPD:REF name="TaggedModel">4hEQRhnZokqLZ8/RSI684QAA</XPD:REF>
 </XPD:OBJ>
 </XPD:OBJ>
 </XPD:OBJ>

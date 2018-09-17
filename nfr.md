@@ -11,6 +11,11 @@
 ![nfr primeira versão](artefacts/nfr/image/nfr1.jpg)
 
 [Clique para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho-2018-2/Documentation/artefacts/nfr/image/nfr1.jpg)
+
+### Segunda versão do NFR
+
+![nfr segunda versão](artefacts/nfr/image/nfr2.jpg)
+
 _____
 
 ## 1. O que é NFR?
