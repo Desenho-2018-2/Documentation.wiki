@@ -2,6 +2,7 @@
 |----|---------|-----|
 |14/09/2018|Criando o documento|[Cleber Castro](https://github.com/cjjcastro)|
 |15/09/2018|Inserindo a primeira versão do NFR|[Cleber Castro](https://github.com/cjjcastro)|
+|16/09/2018|Inserindo a segunda versão do NFR|[Mateus Nóbrega](https://github.com/mateusnr)|
 
 
 # NFR Framework
@@ -16,6 +17,7 @@
 
 ![nfr segunda versão](artefacts/nfr/image/nfr2.jpg)
 
+[Clique para ampliar a imagem](https://raw.githubusercontent.com/wiki/Desenho-2018-2/Documentation/artefacts/nfr/image/nfr2.jpg)
 _____
 
 ## 1. O que é NFR?
