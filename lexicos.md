@@ -8,7 +8,7 @@
 1. Abrir mesa
 2. Caixa
 3. Cliente
-4. Fechar a mesa / fechar conta
+4. Fechar a mesa
 5. Pedido
 6. Prato
 
@@ -74,7 +74,7 @@
 
 |**Nome:**|Prato|
 |:-------:|:----|
-|**Noção:**|É o produto alimentício didponibilizado pelo estabelecimento.|
+|**Noção:**|É o produto alimentício disponibilizado pelo estabelecimento.|
 |**Classificação:**|Objeto|
 |**Impacto(s):**||
 |**Sinônimos:**||
