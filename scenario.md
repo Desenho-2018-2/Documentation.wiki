@@ -6,6 +6,7 @@
 30/09/2018 | Adição dos cenários dos clientes | Felipe Borges
 30/09/2018 | Adição dos cenários da Cozinha/Bar | Felipe Borges
 30/09/2018 | Adição dos cenários do Gerente| Felipe Borges
+30/09/2018 | Adição dos cenários do Garçom| Felipe Borges
 
 
 #### Index
@@ -36,7 +37,6 @@ ___
 
   * Abrir mesa
   * Fechar mesa
-  * Realizar pedido
   * Pegar pedido pronto
 
 
@@ -155,3 +155,35 @@ ____
 **Recurso** | Aplicação em sistemas terminais funcionando
 **Exceção** | Não se aplica
 **Episódios** | O gerente notifica pelo aplicativo a chamada do garçom. <br> O garçom é notificado dessa chamada.
+
+#### Garçom
+____
+
+**Título** | Garçom abrindo a mesa
+-- | --
+**Objetivo** | Demonstrar fluxo de um garçom abrindo a mesa pelo aplicativo
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Garçom e Cliente.
+**Recurso** | Aplicação em sistemas terminais funcionando
+**Exceção** | Não se aplica
+**Episódios** | O cliente chama o garçom. <br> O garçom vem para o atendimento do cliente. <br> O cliente solicita a abertura da mesa. <br> O garçom abre a mesa via aplicativo.
+
+
+**Título** | Fechar mesa
+-- | --
+**Objetivo** | Mostrar o fluxo de fechamento da mesa pelo garçom
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Garçom e cliente.
+**Recurso** | Aplicação em sistemas terminais funcionando
+**Exceção** | C1: Caso o pagamento não tenha sido feito o aplicativo solicitará para o garçom a coleta do pagamento.
+**Episódios** | O cliente chama o garçom. <br> O garçom vem para o atendimento do cliente. <br> O cliente solicita o fechamento da mesa. <br> O garçom fecha a mesa pelo aplicativo [C1].
+
+
+**Título** | Pegar o pedido
+-- | --
+**Objetivo** | Demonstrar o fluxo do garçom pegando o pedido pronto.
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Garçom e Cozinha/Bar
+**Recurso** | Aplicação em sistemas terminais funcionando e pedido pronto.
+**Exceção** | Não se aplica
+**Episódios** | O gerente ou a Coznha notifica que o pedido está pronto. <br> O garçom é notificado via aplicativo. <br> O garçom assina que irá buscar o pedido. <br> O garçom busca o pedido.
