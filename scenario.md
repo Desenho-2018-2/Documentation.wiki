@@ -4,7 +4,7 @@
 --|--|--
 30/09/2018 | Descrição dos principais cenários | Felipe Borges
 30/09/2018 | Adição dos cenários dos clientes | Felipe Borges
-
+30/09/2018 | Adição dos cenários da Cozinha/Bar | Felipe Borges
 
 #### Index
 ___
@@ -37,7 +37,10 @@ ___
   * Realizar pedido
   * Pegar pedido pronto
 
+
+#### Cliente
 ____
+
 
 **Título** | Solicitar pedido
 -- | --
@@ -74,3 +77,31 @@ ____
 **Recurso** | Sistema móvel em funcionamento e o garçom na mesa
 **Exceção** | C1: Caso ainda não tenha realizado o pagamento do pedido o fluxo de pagamento deverá ser realizado
 **Episódios** | O cliente solicita o fechamento da mesa. <br> O garçom realiza o fechamento pelo sistema [C1].
+
+#### Cozinha/Bar
+___
+
+**Título** | Receber pedido
+--|--
+**Objetivo** | Demonstrar o fluxo em que a cozinha recebe o pedido
+**Contexto** | Se encontrar no restaurante e cliente feito pedido
+**Autores** | Cozinheiro e Garçom
+**Recurso** | Sistema funcionando na cozinha e para o Garçom, além de um pedido feito
+**Exceção** | C1: Caso o cliente cancele o pedido o pedido é retirado
+**Episódios** | O pedido é colocado na fila da cozinha [C1]. <br> O cozinheiro coloca o pedido em progresso.
+
+**Título** | Notificar pedidos prontos
+--|--
+**Objetivo** | Demonstrar como é o fluxo da aplicação quando o pedido é feito
+**Contexto** | Pedido ter sido recebido pelo cliente e concluido
+**Exceção** | Não se aplica
+**Episódios** | O cozinheiro conclui o pedido. <br> O cozinheiro notifica pelo aplicativo que o pedido está pronto. <br> O gerente e garçom é notificado. <br>
+
+**Título** | Notificar término de ingredientes
+-- | --
+**Objetivo** | Demonstrar como o cozinheiro poderá notificar a falta de ingredientes
+**Contexto** | Cozinha em operação
+**Autores** | Cozinheiros
+**Recurso** | Aplicação funcionando no terminal da cozinha
+**Exceção** | Não se aplica
+**Episóidos** | O cozinheiro identfica que acabou um ingrediente. <br> O cozinheiro via aplicativo marca aquele ingrediente como em falta. <br> O aplicativo se encarrega de tirar todos as receitas que tinham esse ingrediente do cardapio principal.
