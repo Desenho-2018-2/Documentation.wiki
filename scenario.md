@@ -5,6 +5,8 @@
 30/09/2018 | Descrição dos principais cenários | Felipe Borges
 30/09/2018 | Adição dos cenários dos clientes | Felipe Borges
 30/09/2018 | Adição dos cenários da Cozinha/Bar | Felipe Borges
+30/09/2018 | Adição dos cenários do Gerente| Felipe Borges
+
 
 #### Index
 ___
@@ -104,4 +106,52 @@ ___
 **Autores** | Cozinheiros
 **Recurso** | Aplicação funcionando no terminal da cozinha
 **Exceção** | Não se aplica
-**Episóidos** | O cozinheiro identfica que acabou um ingrediente. <br> O cozinheiro via aplicativo marca aquele ingrediente como em falta. <br> O aplicativo se encarrega de tirar todos as receitas que tinham esse ingrediente do cardapio principal.
+**Episódios** | O cozinheiro identfica que acabou um ingrediente. <br> O cozinheiro via aplicativo marca aquele ingrediente como em falta. <br> O aplicativo se encarrega de tirar todos as receitas que tinham esse ingrediente do cardapio principal.
+
+#### Gerente
+____
+
+**Título** | Receber notificações de mesas abertas
+-- | --
+**Objetivo** | Demonstrar o fluxo de notificações das mesas abertas pelo gerente
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Gerente e Garçom
+**Recurso** | Aplicação em sistemas terminais funcionando
+**Exceção** | Não se aplica
+**Episódios** | O garçom abre uma mesa. <br> O gerente é notificado dessa abertura em seu sistema.
+
+**Título** | Receber notificações de fechamento de mesas
+-- | --
+**Objetivo** | Demonstrar o fluxo de notificações das mesas fechadas pelo gerente
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Gerente e Garçom
+**Recurso** | Aplicação em sistemas terminais funcionando
+**Exceção** | Não se aplica
+**Episódios** | O garçom fecha uma mesa. <br> O gerente é notificado do fechamento dessa mesa em seu sistema.
+
+**Título** | Receber notificaçõesde mesas abertas
+-- | --
+**Objetivo** | Demonstrar o fluxo de notificações das mesas abertas pelo gerente
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Gerente e Garçom
+**Recurso** | Aplicação em sistemas terminais funcionando
+**Exceção** | Não se aplica
+**Episódios** | O garçom abre uma mesa. <br> O gerente é notificado dessa abertura em seu sistema.
+
+**Título** | Receber notificaçõesde de pagamento das mesas
+-- | --
+**Objetivo** | Demonstrar o fluxo de notificações dos pagamentos das mesas para o gerente
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Gerente e Garçom
+**Recurso** | Aplicação em sistemas terminais funcionando
+**Exceção** | Não se aplica
+**Episódios** | O cliente realiza o pagamento para um garçom. <br> O gerente é notificado dessa ação em seu sistema.
+
+**Título** | Gerente chamar garçons
+-- | --
+**Objetivo** | Demonstrar de chamada dos garçons pelo gerente
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Gerente e Garçom
+**Recurso** | Aplicação em sistemas terminais funcionando
+**Exceção** | Não se aplica
+**Episódios** | O gerente notifica pelo aplicativo a chamada do garçom. <br> O garçom é notificado dessa chamada.
