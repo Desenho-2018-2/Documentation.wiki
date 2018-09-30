@@ -1,4 +1,4 @@
-# Dinâmicas 🍔 
+# Dinâmicas
 ________
 ## [[Dinâmica I| Dinamica-I]]
 
@@ -19,6 +19,8 @@ ________
 * [[MOSCOW | moscow ]]
 
 **Modelagem**
+
+* [[Cenários | scenario ]]
 * [[Especificação de Caso de Uso | Especificacao-de-caso-de-uso]]
 * [[Diagrama de caso de uso | use-case-diagram]]
 * [[Product Backlog | backlog]]
@@ -36,14 +38,14 @@ ________
 
 [[Abordagem | Abordagem]]
 
-[[Modelagem do Processo | ModelagemProcesso]] 
+[[Modelagem do Processo | ModelagemProcesso]]
 
 ## [[Dinâmica III | Dinamica-III]]
 ## [[Dinâmica IV | Dinamica-IV]]
 ## [[Dinâmica V | Dinamica-V ]]
 
 ******
-# Atas ☕
+# Atas
 
 * [[21-08-2018 | Ata-1]]
 * [[22-08-2018 | Ata-2]]
