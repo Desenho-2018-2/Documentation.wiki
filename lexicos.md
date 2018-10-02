@@ -52,9 +52,9 @@
 
 |**Nome:**|Conta|
 |:-------:|:----|
-|**Noção:**||
-|**Classificação:**||
-|**Impacto(s):**||
+|**Noção:**|Lista de todos os produtos pedidos no estabelecimento pertencente a um cliente, com seus respectivos preços e a soma de todos os produtos.|
+|**Classificação:**|Objeto|
+|**Impacto(s):**|Após o cliente fazer todos os seus pedidos e desejar ir embora, ele irá pagar a conta|
 |**Sinônimos:**||
 
 ### Fechar mesa
