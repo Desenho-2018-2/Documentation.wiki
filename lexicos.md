@@ -1,7 +1,7 @@
 |Data|Descrição|Autor|
 |----|---------|-----|   
 |22/09/2018|Criando o documento|[Cleber Castro](https://github.com/cjjcastro)|
-|01/10/2018|Adição de léxicos ao documento|[Mateus Nóbrega](https://github.com/mateusnr)| 
+|01/10/2018|Adição de léxicos ao documento e melhora na descrição dos léxicos|[Mateus Nóbrega](https://github.com/mateusnr)| 
 
 <br/><br/>
 
@@ -9,12 +9,15 @@
 
 1. Abrir mesa
 2. Caixa
-3. Conta
+3. Cardápio
 4. Cliente
-5. Fechar a mesa
-6. Garçom
-7. Pedido
-8. Prato
+5. Conta
+6. Cozinha
+7. Fazer um pedido
+8. Fechar a mesa
+9. Garçom
+10. Pedido
+11. Prato
 
 <br/>
 
@@ -33,10 +36,21 @@
 
 |**Nome:**|Gerente|
 |:-------:|:------|
-|**Noção:**|Pessoa responsável por administrar a entrada e saída produtos, o fechamento de mesas e o controle financeiro.|
+|**Noção:**|Pessoa responsável por administrar a entrada e saída produtos, o fechamento de mesas, o recebimento do pagamento dos clientes e o controle financeiro.|
 |**Classificação:**|Sujeito|
-|**Impacto(s):**||
+|**Impacto(s):**|O caixa irá controlar o fluxo do dinheiro proveniente dos pagamentos das contas.|
 |**Sinônimos:**|Caixa|
+
+
+### Cardápio
+
+|**Nome:**|Cardápio|
+|:-------:|:----|
+|**Noção:**|Uma lista, normalmente com mais de uma página, contendo todos os produtos disponíveis no estabelecimento, como alimentos, bebidas, etc.|
+|**Classificação:**|Objeto|
+|**Impacto(s):**|O cliente pode ver qual prato ele vai querer pedir|
+|**Sinônimos:**|menu|
+
 
 ### Cliente
 
@@ -55,6 +69,24 @@
 |**Noção:**|Lista de todos os produtos pedidos no estabelecimento pertencente a um cliente, com seus respectivos preços e a soma de todos os produtos.|
 |**Classificação:**|Objeto|
 |**Impacto(s):**|Após o cliente fazer todos os seus pedidos e desejar ir embora, ele irá pagar a conta|
+|**Sinônimos:**|comanda|
+
+### Cozinha
+
+|**Nome:**|Cozinha|
+|:-------:|:----|
+|**Noção:**|Um espaço dentro de um estabelecimento reservado para o preparo de comida.|
+|**Classificação:**|Objeto|
+|**Impacto(s):**|As comidas pedidas pelos clientes serão preparadas na cozinha.|
+|**Sinônimos:**||
+
+### Fazer um pedido
+
+|**Nome:**|Fazer um pedido|
+|:-------:|:----|
+|**Noção:**|É a atividade do cliente informar ao garçom quais produtos oferecidos pelo estabelecimento ele está interessado em consumir.|
+|**Classificação:**|Verbo|
+|**Impacto(s):**|Após o cliente fazer o pedido, o garçom irá providenciar as bebidas e a cozinha irá começar a preparar o prato.|
 |**Sinônimos:**||
 
 ### Fechar mesa
