@@ -1,0 +1,11 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+05/09/18|0.1|Criação do Documento|Ramon Sales
+29/10/18|0.2|Atualização do fluxo|Ramon Sales
+
+## Diagrama de Casos de Uso
+### Versão 1
+![Diagrama de Casos de Uso Versão 1](https://i.imgur.com/mJrnh1l.png)
+
+### Versão 2
+![Diagrama de Casos de Uso Versão 2](https://i.imgur.com/nffATCv.png)
