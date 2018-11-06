@@ -43,7 +43,7 @@ ________
 
 ## [[Dinâmica III | Dinamica-III]]
 
-* [[MER | mer]]
+* [[MER | Modelo-Entidade-Relacionamento]]
 * [[DER | der]]
 
 ## [[Dinâmica IV | Dinamica-IV]]
