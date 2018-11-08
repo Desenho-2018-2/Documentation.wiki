@@ -8,7 +8,7 @@
   * #### USER_TYPE (__idUserType__, description)
   * #### USER (__cpf__, idUserType, email, username, password)
   * #### REQUEST_TABLE (__idRequestTable__, status)
-  * #### PRODUCT (__idProduct__, productName, descriptio, price)
+  * #### PRODUCT (__idProduct__, productName, description, price)
     * #### DRINK (drinkType, capacity)
     * #### FOOD (portion)
   * #### REQUEST (__idRequest__, idRequestTable, idProduct, quantity)
