@@ -46,7 +46,7 @@ $ git commit -s
 
 * __US/#nºUS__ - Branch utilizada para o desenvolvimento de novas features do _Product Backlog_. O número da US deve conter o mesmo número que estará localizado no Kanban do Zenhub.
 
-* __feature/<featureName>/trelloCardNumber__ - A Branch utilizada para o desenvolvimento de novas features do _Product Backlog_. O número da US deve conter o mesmo número que estará localizado no Trello. (Aplicado à PickEat Backend API)
+* __feature/featureName/trelloCardNumber__ - A Branch utilizada para o desenvolvimento de novas features do _Product Backlog_. O número da US deve conter o mesmo número que estará localizado no Trello. (Aplicado à PickEat Backend API)
 
 # Zenhub
 
