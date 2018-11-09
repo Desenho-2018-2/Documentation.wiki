@@ -44,7 +44,9 @@ $ git commit -s
 
 * __development__ - Branch para integração de novas funcionalidades, onde será permitido a entrega das features desenvolvidas e que estão em um estágio avançado de completude. Será o branch base para o início do desenvolvimento das features e da correção de bugs. Aqui também serão _mergeadas_ as releases.
 
-* __US/#nºUS__ - Branch utilizada para o desenvolvimento de novas features do _Product backlog_. A número da US deve conter o mesmo número que estará localizado no Kanban do Zenhub.
+* __US/#nºUS__ - Branch utilizada para o desenvolvimento de novas features do _Product Backlog_. O número da US deve conter o mesmo número que estará localizado no Kanban do Zenhub.
+
+* __feature/<featureName>/trelloCardNumber__ - A Branch utilizada para o desenvolvimento de novas features do _Product Backlog_. O número da US deve conter o mesmo número que estará localizado no Trello. (Aplicado à PickEat Backend API)
 
 # Zenhub
 
