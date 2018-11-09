@@ -1,8 +1,8 @@
 |Data|Versão|Descrição|Autor(es)|
 |--|--|---|--|
 |06/11/2018|0.1|Criação e elaboração do documento|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
-|08/11/2018|0.1|Criação inical do DER|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
-|08/11/2018|0.1|Criação inical do lógico|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
+|08/11/2018|0.2|Criação inical do DER|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
+|08/11/2018|0.3|Criação inical do lógico|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
 
 ## Modelo Entidade Relacionamento
 
