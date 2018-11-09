@@ -43,8 +43,7 @@ ________
 
 ## [[Dinâmica III | Dinamica-III]]
 
-* [[MER | Modelo-Entidade-Relacionamento]]
-* [[DER | der]]
+* [[Modelagem do banco de dados | Modelo-Entidade-Relacionamento]]
 
 ## [[Dinâmica IV | Dinamica-IV]]
 ## [[Dinâmica V | Dinamica-V ]]

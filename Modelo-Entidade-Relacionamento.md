@@ -1,6 +1,8 @@
 |Data|Versão|Descrição|Autor(es)|
 |--|--|---|--|
 |06/11/2018|0.1|Criação e elaboração do documento|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
+|08/11/2018|0.1|Criação inical do DER|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
+|08/11/2018|0.1|Criação inical do lógico|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
 
 ## Modelo Entidade Relacionamento
 
@@ -21,4 +23,12 @@ Um USER TYPE pode conter vários USER, mas um USER tem somente um único USER TY
 ``` 
 Um PRODUCT pode ser DRINK ou FOOD, mas DRINK ou FOOD somente pode ser PRODUCT.
 ```
+## Diagrama Entidade Relacionamento
+
+[![](./image/conceitual.png)](./image/conceitual.png)
+
+## Diagrama Lógico
+
+[![](./image/logico.png)](./image/logico.png)
+
 
