@@ -2,6 +2,9 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/09/18|0.1|Criação do Documento|Ramon Sales
 29/10/18|0.2|Atualização do fluxo|Ramon Sales
+10/11/18|0.3|Adição da versão 3|Mateus Nóbrega
+
+<br/>
 
 ## Diagrama de Casos de Uso
 ### Versão 1
