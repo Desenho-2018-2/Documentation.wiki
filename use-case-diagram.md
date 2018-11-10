@@ -9,3 +9,6 @@ Data|Versão|Descrição|Autor
 
 ### Versão 2
 ![Diagrama de Casos de Uso Versão 2](https://i.imgur.com/nffATCv.png)
+
+### Versão 3
+![Diagrama de Casos de Uso Versão 3](image/usecases.png)
