@@ -48,6 +48,10 @@ ________
 ## [[Dinâmica IV | Dinamica-IV]]
 ## [[Dinâmica V | Dinamica-V ]]
 
+## Planejamento das Sprints
+
+* [[Sprint 01| Planejamento-Sprint-01]]
+
 ******
 # Atas
 
