@@ -1,3 +1,7 @@
+|Data|Versão|Descrição|Autor|
+|----|----------|-----|-----|   
+|10/1/2018|0.1|Criação do Documento|[Filipe Dias](https://github.com/filypsdias)|
+
 ### 1. Resumo da Sprint:
 Número da sprint: 01
 
