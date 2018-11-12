@@ -1,3 +1,7 @@
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|11/11/2018|0.1|Criação da primeira versão|[Filipe Dias](https://github.com/filypsdias)|
+
 ## 1: Introdução
 1.1	Finalidade
 Tal documento visa apresentar uma visão geral da arquitetura que será usada no desenvolvimento do projeto PickEat e permite um maior entendimento do sistema do próprio, tal qual como irá se comportar e como irá se comunicar com as outras aplicações que compõem o projeto. Será possível, com este documento, entender a arquitetura do nosso sistema.
@@ -27,9 +31,11 @@ __C__: CONTROLLER. Responsável por controlar o fluxo de informações entre a c
 
 <img src="image/mtv.png" width="500px">
 
-__M__: MODEL. Representa as entidades do sistema; ou seja, é a maneira na qual os dados serão persistidos no banco..
-__T__: TEMPLATE. Assim como a View no [MVC](MVC), a camada Template contém questões relacionadas à apresentação. Nessa camada é descrito como o conteúdo é apresentado na tela e como as requisições são realizadas.
-__V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ no [MVC][MVC], cujo objetivo é controlar o fluxo das informações. É responsável por implementar a lógica que auxliia a comunicação entra a Model e a Template.
+__M__: MODEL. Representa as entidades do sistema; ou seja, é a maneira na qual os dados serão persistidos no banco.
+
+__T__: TEMPLATE. Assim como a View no [MVC](https://github.com/Desenho-2018-2/Documentation/wiki/Documento-Arquitetura#21-mvc), a camada Template contém questões relacionadas à apresentação. Nessa camada é descrito como o conteúdo é apresentado na tela e como as requisições são realizadas.
+
+__V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ no [MVC](https://github.com/Desenho-2018-2/Documentation/wiki/Documento-Arquitetura#21-mvc), cujo objetivo é controlar o fluxo das informações. É responsável por implementar a lógica que auxliia a comunicação entra a Model e a Template.
 
 ## 3: Padrões de Projeto
 ### 3.1 Padrões de Projeto
@@ -114,5 +120,8 @@ NFR é um framework conceitual orientado aos requisitos não funcionais, os quai
 
 
 
-Referências
-CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
+## Referências
+____________________
+* CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
+
+* https://github.com/gabrielziegler3/Requisitos-2018-1/wiki
