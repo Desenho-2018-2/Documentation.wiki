@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |11/11/2018|0.1|Criação da primeira versão|[Filipe Dias](https://github.com/filypsdias)|
+|14/11/2018|0.2|Adicionando propriedades Spring|[Filipe Dias](https://github.com/filypsdias)|
 
 ## 1: Introdução
 1.1	Finalidade
