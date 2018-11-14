@@ -53,6 +53,11 @@ ________
 
 * [[Sprint 01| Planejamento-Sprint-01]]
 
+## Fechamento das Sprints
+
+* [[Sprint 01| Fechamento-Sprint-01]]
+
+
 ******
 # Atas
 

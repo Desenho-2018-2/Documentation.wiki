@@ -17,6 +17,8 @@ PickEat é um sistema desenvolvido para restaurantes, cujo objetivo é facilitar
 ## 2: Representação Arquitetural
 PickEat será desenvolvido através da arquitetura padrão da framework Python Django, a qual está baseada no conceito MVC (__Model__, __View__ & __Controller__). Por se tratar de uma aplicação web, PickEat irá se integrar facilmente com a arquitetura padrão do Django, no qual utiliza o conceito de MVC adaptando o mesmo para um padrão conhecido como MTV (__Model__ __Template__ & __View__).
 
+Alguns microserviços do software serão desenvolvidos utlizando a framework Spring Boot, a qual é baseada no conceito de MVC (__Model__, __View__ & __Controller__), porém, diferindo do Django, não está adaptada para nenhum outro tipo de conceito.
+
 ### 2.1 MVC
 
 <img src="image/mvc.png" width="500px">
@@ -59,6 +61,8 @@ __V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ n
 ## 5:	Visão Lógica
 ### 5.1	Visão Geral: Pacotes e Camadas
 <!-- Colocar Diagrama de Pacotes -->
+
+#### Django
 
 <!-- __apps__: cada app tem uma pasta com as suas models, views, formulários, testes, templates e arquivos estáticos. Além disso, também há um arquivo URLs que será incluso no URLs global.
 
@@ -108,6 +112,8 @@ __utility__ : arquivos para o auxílio na instalação do software.
 
 __requirements__ : organiza todos os pacotes/componentes que a aplicação utiliza em arquivos. -->
 
+#### Spring Boot
+
 ### 5.2	Visão Geral: Classes
 
 
@@ -116,8 +122,7 @@ __requirements__ : organiza todos os pacotes/componentes que a aplicação utili
 Modelagem do Sistema
 
 ## 5.3	Visão Geral: Requisitos não-funcionais
-NFR é um framework conceitual orientado aos requisitos não funcionais, os quais são considerados “cidadãos” de primeira ordem. O modelo utilizado no NFR Framework é chamado Softgoal Interdependency Graph (SIG). O SIG é abstraído em um diagrama formado por Softgoal (requisito de qualidade), argumentação, impactos, legenda e operacionalização. Segue o NFR do projeto PickEat
-
+NFR é um framework conceitual orientado aos requisitos não funcionais, os quais são considerados “cidadãos” de primeira ordem. O modelo utilizado no NFR Framework é chamado Softgoal Interdependency Graph (SIG). O SIG é abstraído em um diagrama formado por Softgoal (requisito de qualidade), argumentação, impactos, legenda e operacionalização. Os modelos de NFR do PickEat podem ser encontrados [aqui](https://github.com/Desenho-2018-2/Documentation/wiki/nfr). A versão mais atualizada do NRF do PickEat está disponível [aqui](https://github.com/Desenho-2018-2/Documentation/wiki/nfr#segunda-vers%C3%A3o-do-nfr).
 
 
 ## Referências
