@@ -2,6 +2,7 @@
 |----|------|---------|-----|
 |11/11/2018|0.1|Criação da primeira versão|[Filipe Dias](https://github.com/filypsdias)|
 |14/11/2018|0.2|Adicionando propriedades Spring|[Filipe Dias](https://github.com/filypsdias)|
+|15/11/2018|0.3|Atualizando NFR|[Filipe Dias](https://github.com/filypsdias)|
 
 ## 1: Introdução
 1.1	Finalidade
@@ -55,8 +56,8 @@ __V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ n
 ### 4.1 Pickeat
 |Requisito|Ferramenta/Solução|
 |---------|------------------|
-|Linguagem|Python 3.7.0|
-|Framework|Django 2.1.2|
+|Linguagem|Python 3.7.0, Java 1.8.1|
+|Framework|Django 2.1.2, Spring Boot|
 |Plataforma|Navegadores Google Chrome, Safari e Firefox|
 
 ## 5:	Visão Lógica
@@ -123,7 +124,9 @@ __requirements__ : organiza todos os pacotes/componentes que a aplicação utili
 Modelagem do Sistema
 
 ## 5.3	Visão Geral: Requisitos não-funcionais
-NFR é um framework conceitual orientado aos requisitos não funcionais, os quais são considerados “cidadãos” de primeira ordem. O modelo utilizado no NFR Framework é chamado Softgoal Interdependency Graph (SIG). O SIG é abstraído em um diagrama formado por Softgoal (requisito de qualidade), argumentação, impactos, legenda e operacionalização. Os modelos de NFR do PickEat podem ser encontrados [aqui](https://github.com/Desenho-2018-2/Documentation/wiki/nfr). A versão mais atualizada do NRF do PickEat está disponível [aqui](https://github.com/Desenho-2018-2/Documentation/wiki/nfr#segunda-vers%C3%A3o-do-nfr).
+NFR é um framework conceitual orientado aos requisitos não funcionais, os quais são considerados “cidadãos” de primeira ordem. O modelo utilizado no NFR Framework é chamado Softgoal Interdependency Graph (SIG). O SIG é abstraído em um diagrama formado por Softgoal (requisito de qualidade), argumentação, impactos, legenda e operacionalização. Abaixo está a versão mais atualizada do NFR do PickEat. Para visualizar versões anteriores, clique [aqui](https://github.com/Desenho-2018-2/Documentation/wiki/nfr). 
+
+<img src="https://raw.githubusercontent.com/wiki/Desenho-2018-2/Documentation/artefacts/nfr/image/nfr2.jpg" width="500px">
 
 
 ## Referências
