@@ -53,6 +53,7 @@ ________
 ## Planejamento das Sprints
 
 * [[Sprint 01| Planejamento-Sprint-01]]
+* [[Sprint 02| Planejamento-Sprint-02]]
 
 ## Fechamento das Sprints
 

@@ -1,0 +1,26 @@
+|Data|Versão|Descrição|Autor|
+|----|----------|-----|-----|   
+|14/11/2018|0.1|Criação do Documento|[Filipe Dias](https://github.com/filypsdias)|
+
+### 1. Resumo da Sprint:
+Número da sprint: 02
+
+Data de início: 14/11/2018
+
+Data de Término: 16/11/2018
+
+### Duração: 2 dias
+
+Membros presentes: Todos
+
+### 2. Duplas de Pareamento
+Felipe Borges & Matheus Nóbrega
+Filipe Dias & Amanda Pires
+Gustavo Carvalho & Cléber Júnior
+Ramón Sales & Mateus Henrique
+
+### 3. Backlog da Sprint
+* [Manter Menu](https://github.com/Desenho-2018-2/Menu/issues/3)
+* [Manter Orders]()
+* [Manter PickEat FrontEnd]()
+* [Manter Tasker](https://github.com/Desenho-2018-2/Tasker/issues/3)
