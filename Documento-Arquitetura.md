@@ -3,9 +3,10 @@
 |11/11/2018|0.1|Criação da primeira versão|[Filipe Dias](https://github.com/filypsdias)|
 |14/11/2018|0.2|Adicionando propriedades Spring|[Filipe Dias](https://github.com/filypsdias)|
 |15/11/2018|0.3|Atualizando NFR|[Filipe Dias](https://github.com/filypsdias)|
+|16/11/2018|0.3|Atualizando Padrões GOF|[Filipe Dias](https://github.com/filypsdias)|
 
 ## 1: Introdução
-1.1	Finalidade
+### 1.1	Finalidade
 Tal documento visa apresentar uma visão geral da arquitetura que será usada no desenvolvimento do projeto PickEat e permite um maior entendimento do sistema do próprio, tal qual como irá se comportar e como irá se comunicar com as outras aplicações que compõem o projeto. Será possível, com este documento, entender a arquitetura do nosso sistema.
 
 ### 1.2	Escopo
@@ -43,12 +44,13 @@ __V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ n
 
 ## 3: Padrões de Projeto
 ### 3.1 Padrões de Projeto
-|Padrão GOFs|Forma Aplicada|Classe Aplicada|
-|-----------|--------------|---------------|
-|Builder|x|x|
-|Façade|x|x|
-|Observer|x|x|
-|State|x|x|
+|Padrão GOFs|Forma Aplicada|Repositório Aplicado|Aplicação|
+|-----------|--------------|---------------|----|
+|Builder|x|x|x|
+|Façade|x|x|x|
+|Observer|x|x|x|
+|State|x|x|x|
+|Composite|Criação de um cardápio de vários produtos|[Menu](https://github.com/Desenho-2018-2/Menu)|[Composite](https://github.com/Desenho-2018-2/Documentation/wiki/Design-Patterns#forma-adaptada) 
 
 ### 3.2 GRASP
 

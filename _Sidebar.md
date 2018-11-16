@@ -45,6 +45,7 @@ ________
 
 * [[Modelagem do banco de dados | Modelo-Entidade-Relacionamento]]
 * [[Documento de Arquitetura | Documento-Arquitetura]]
+* [[Design Patterns | Design-Patterns]]
 
 ## [[Dinâmica IV | Dinamica-IV]]
 ## [[Dinâmica V | Dinamica-V ]]
