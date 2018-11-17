@@ -58,6 +58,7 @@ ________
 ## Fechamento das Sprints
 
 * [[Sprint 01| Fechamento-Sprint-01]]
+* [[Sprint 02| Fechamento-Sprint-02]]
 
 
 ******
@@ -68,3 +69,5 @@ ________
 * [[27-08-2018 | Ata-3 ]]
 * [[05-09-2018 | Ata-4 ]]
 * [[09-11-2018 | Ata-5 ]]
+* [[10-11-2018 | Ata-6 ]]
+* [[17-11-2018 | Ata-7 ]]
