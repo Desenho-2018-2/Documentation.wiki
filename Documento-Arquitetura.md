@@ -122,3 +122,5 @@ ____________________
 * CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
 
 * https://github.com/gabrielziegler3/Requisitos-2018-1/wiki
+
+* https://www.uml-diagrams.org/
