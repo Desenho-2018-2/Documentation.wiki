@@ -7,6 +7,8 @@
 |21/11/2018|0.4|Criando esqueleto das visões arquiteturais e adicionando instruções da documentação para a equipe|[Felipe Borges](https://github.com/Bumbleblo)|
 |21/11/2018|0.4|Adicionando esqueleto do artefato com as visões|[Felipe Borges](https://github.com/Bumbleblo)|
 |21/11/2018|0.4|Adicionando diagrama de classes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
+|21/11/2018|0.4|Adicionando diagrama de estados do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
+
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -76,13 +78,24 @@ ____
 
 ### 1.1 Tasker
 
+O microserviço de gerenciamento de ordens nomeado de *Tasker* provê a implementação da fila de um restaurante bem como o serviço de notificação de pedidos prontos.
+
+O **Tasker** é implementando utilizando o estilo arquitetural *MTV* no *framework* django_restful. Como estamos falando de uma *REST API* o **Tasker** não possui a camada de *Template*.
+
+Este microserviço utiliza dos padrões arquiteturais *Template* e *State* para gerenciar a transição entre os pedidos bem como o padrão arquitetural *Observer* para realizar a notificação quando um pedido transita do estado *Cooking* para *Done*. Mais detalhes sobre a transição dos estados na fila está detalhado no *Diagrama de estados* do microserviço.
+
+#### 1.11 Diagrama de estados de uma Ordem da filypsdias
+
+![Diagrama de Estados](image/tasker_architecture/state_diagram_tasker.png)
+
+
 #### 1.12 Diagrama de classes da camada de modelos
 
-![Imagem](image/tasker_architecture/class_diagram_tasker_model.png)
+![Diagrama de classes da camada model](image/tasker_architecture/class_diagram_tasker_model.png)
 
 #### 1.13 Diagrama de classes da camada de visualização
 <!-- deixe esta tag assim, geralmente ninguém consegue ver o diagrama e dessa forma irá ocupar o máximo possível da tela -->
-![Imagem](image/tasker_architecture/class_diagram_tasker_view.png)
+![Diagrama de classes da camada view](image/tasker_architecture/class_diagram_tasker_view.png)
 
 ### 1.2 Menu
 ### 1.3 Orders
