@@ -5,7 +5,8 @@
 |15/11/2018|0.3|Atualizando NFR|[Filipe Dias](https://github.com/filypsdias)|
 |16/11/2018|0.3|Atualizando Padrões GOF|[Filipe Dias](https://github.com/filypsdias)|
 |21/11/2018|0.4|Criando esqueleto das visões arquiteturais e adicionando instruções da documentação para a equipe|[Felipe Borges](https://github.com/Bumbleblo)|
-|21/11/2018|0.4|Adicionando artefatos da visão lógica microserviço Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
+|21/11/2018|0.4|Adicionando esqueleto do artefato com as visões|[Felipe Borges](https://github.com/Bumbleblo)|
+|21/11/2018|0.4|Adicionando diagrama de classes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -74,6 +75,15 @@ ____
 <!-- Coloquem os respectivos diagramas de classes-->
 
 ### 1.1 Tasker
+
+#### 1.12 Diagrama de classes da camada de modelos
+
+![Imagem](image/tasker_architecture/class_diagram_tasker_model.png)
+
+#### 1.13 Diagrama de classes da camada de visualização
+<!-- deixe esta tag assim, geralmente ninguém consegue ver o diagrama e dessa forma irá ocupar o máximo possível da tela -->
+![Imagem](image/tasker_architecture/class_diagram_tasker_view.png)
+
 ### 1.2 Menu
 ### 1.3 Orders
 
