@@ -84,7 +84,7 @@ O **Tasker** é implementando utilizando o estilo arquitetural *MTV* no *framewo
 
 Este microserviço utiliza dos padrões arquiteturais *Template* e *State* para gerenciar a transição entre os pedidos bem como o padrão arquitetural *Observer* para realizar a notificação quando um pedido transita do estado *Cooking* para *Done*. Mais detalhes sobre a transição dos estados na fila está detalhado no *Diagrama de estados* do microserviço.
 
-#### 1.11 Diagrama de estados de uma Ordem da filypsdias
+#### 1.11 Diagrama de estados de uma Ordem da fila 
 
 ![Diagrama de Estados](image/tasker_architecture/state_diagram_tasker.png)
 
