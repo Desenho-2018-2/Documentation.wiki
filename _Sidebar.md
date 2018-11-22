@@ -45,9 +45,11 @@ ________
 
 * [[Modelagem do banco de dados | Modelo-Entidade-Relacionamento]]
 * [[Documento de Arquitetura | Documento-Arquitetura]]
-* [[Design Patterns | Design-Patterns]]
 
 ## [[Dinâmica IV | Dinamica-IV]]
+
+* [[Design Patterns | Design-Patterns]]
+
 ## [[Dinâmica V | Dinamica-V ]]
 
 ## Planejamento das Sprints
