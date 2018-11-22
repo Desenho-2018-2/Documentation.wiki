@@ -5,9 +5,10 @@
 |15/11/2018|0.3|Atualizando NFR|[Filipe Dias](https://github.com/filypsdias)|
 |16/11/2018|0.3|Atualizando Padrões GOF|[Filipe Dias](https://github.com/filypsdias)|
 |21/11/2018|0.4|Criando esqueleto das visões arquiteturais e adicionando instruções da documentação para a equipe|[Felipe Borges](https://github.com/Bumbleblo)|
-|21/11/2018|0.4|Adicionando esqueleto do artefato com as visões|[Felipe Borges](https://github.com/Bumbleblo)|
-|21/11/2018|0.4|Adicionando diagrama de classes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
-|21/11/2018|0.4|Adicionando diagrama de estados do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
+|21/11/2018|0.5|Adicionando esqueleto do artefato com as visões|[Felipe Borges](https://github.com/Bumbleblo)|
+|21/11/2018|0.6|Adicionando diagrama de classes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
+|21/11/2018|0.7|Adicionando diagrama de estados do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
+|22/11/2018|0.8|Atualizando Visão Lógica do Microserviço Menu|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
 
 
 ## 1: Introdução
@@ -73,16 +74,13 @@ ____
 
 <!-- Coloque os casos de uso -->
 
-## 2 - Visão Lógica
-<!-- Coloquem os respectivos diagramas de classes-->
-
 ### 1.1 Tasker
 
 O microserviço de gerenciamento de ordens nomeado de *Tasker* provê a implementação da fila de um restaurante bem como o serviço de notificação de pedidos prontos.
 
-O **Tasker** é implementando utilizando o estilo arquitetural *MTV* no *framework* django_restful. Como estamos falando de uma *REST API* o **Tasker** não possui a camada de *Template*.
+O **Tasker** é implementando utilizando o estilo arquitetural *MTV* no *framework* django_restful. Como estamos falando de uma *REST API*, o **Tasker** não possui a camada de *Template*.
 
-Este microserviço utiliza dos padrões arquiteturais *Template* e *State* para gerenciar a transição entre os pedidos bem como o padrão arquitetural *Observer* para realizar a notificação quando um pedido transita do estado *Cooking* para *Done*. Mais detalhes sobre a transição dos estados na fila está detalhado no *Diagrama de estados* do microserviço.
+Este microserviço utiliza dos padrões arquiteturais *Template Method* e *State* para gerenciar a transição entre os pedidos bem como o padrão arquitetural *Observer* para realizar a notificação quando um pedido transita do estado *Cooking* para *Done*. Mais detalhes sobre a transição dos estados na fila está detalhado no *Diagrama de estados* do microserviço.
 
 #### 1.11 Diagrama de estados de uma Ordem da fila 
 
@@ -98,15 +96,27 @@ Este microserviço utiliza dos padrões arquiteturais *Template* e *State* para 
 ![Diagrama de classes da camada view](image/tasker_architecture/class_diagram_tasker_view.png)
 
 ### 1.2 Menu
+
+*Menu* apresenta dois microserviços: *menu-microservice-product* e *menu-microservice-product-type*. Ambos proveem a implementação de um cadastro de produtos e seus respectivos cardápios em um restaurante. 
+
+**Menu** é implementado utilizando o estilo arquitetural *MVC*, apresentado pela *framework* Spring Boot. Por se tratar de uma *REST API*, a camada de *VIEW* não é implementada.
+
+Estes microserviços utilizam dos padrões arquiteturais *Composite* para a criação de Cardápios (composto de vários Produtos hierarquicamente iguais), *Factory Method*, *Template Method*, *Builder & *Singleton* na criação de *Loggers*, os quais que, por sua vez, permitem criar relatórios para o gerenciamento do Restaurante.
+
+#### 1.21 Diagrama
+
 ### 1.3 Orders
+
+## 2 - Visão Lógica
+<!-- Coloquem os respectivos diagramas de classes-->
 
 ## 3 - Visão de Desenvolvimento
 
 <!-- Coloquem os diagramas de pacotes e aqui também se encaixa o diagrama de componente do sistema -->
 
-### 1.1 Tasker
-### 1.2 Menu
-### 1.3 Orders
+### 3.1 Tasker
+### 3.2 Menu
+### 3.3 Orders
 
 ## 4 - Visão Fisica
 
@@ -121,6 +131,6 @@ ____________________
 
 * CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
 
-* https://github.com/gabrielziegler3/Requisitos-2018-1/wiki
+* 2018-1, Requisitos. Avaiable in: https://github.com/gabrielziegler3/Requisitos-2018-1/wiki
 
-* https://www.uml-diagrams.org/
+* UML Diagrams. Avaiable in: https://www.uml-diagrams.org/
