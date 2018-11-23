@@ -1,5 +1,7 @@
 ## Desenho e Arquitetura de Software 2018-2
 
+<img src="image/logo.png" width="500px">
+
 ### Equipe 
 
 ||Nome|E-mail|GitHub|
