@@ -27,6 +27,9 @@ PickEat é um sistema desenvolvido para restaurantes, cujo objetivo é facilitar
 |UnB|Universidade de Brasília|
 
 ## 2: Estilo Arquitetural
+
+Foi adotada a arquitetura de software distribuída, utilizando o conceito de microservices. Nos sistemas distribuídos o software de sistema é executado em um grupo de processadores fracamente integrados, que cooperam entre si conectados por uma rede.
+
 PickEat será desenvolvido através da arquitetura padrão da framework Python Django, a qual está baseada no conceito MVC (__Model__, __View__ & __Controller__). Por se tratar de uma aplicação web, PickEat irá se integrar facilmente com a arquitetura padrão do Django, no qual utiliza o conceito de MVC adaptando o mesmo para um padrão conhecido como MTV (__Model__ __Template__ & __View__).
 
 Alguns microserviços do software serão desenvolvidos utlizando a framework Spring Boot, a qual é baseada no conceito de MVC (__Model__, __View__ & __Controller__), porém, diferindo do Django, não está adaptada para nenhum outro tipo de conceito.
@@ -106,7 +109,11 @@ Este microserviço utiliza dos padrões arquiteturais *Template Method* e *State
 
 **Menu** é implementado utilizando o estilo arquitetural *MVC*, apresentado pela *framework* Spring Boot. Por se tratar de uma *REST API*, a camada de *VIEW* não é implementada.
 
-Estes microserviços utilizam dos padrões arquiteturais *Composite* para a criação de Cardápios (composto de vários Produtos hierarquicamente iguais), *Factory Method*, *Template Method*, *Builder & *Singleton* na criação de *Loggers*, os quais que, por sua vez, permitem criar relatórios para o gerenciamento do Restaurante.
+Estes micro-serviços utilizam dos padrões arquiteturais *Composite* para a criação de Cardápios (composto de vários Produtos hierarquicamente iguais), *Factory Method*, *Template Method*, *Facade* e *Builder*  na criação de *Loggers*, os quais que, por sua vez, permitem criar relatórios para o gerenciamento do Restaurante.
+
+O product type é responsável pelo CRUD de tipos de produtos (suco, petiscos, refeição etc) e o product é responsável pelo CRUD de produtos (suco de laranja, porção de carne de sol etc).
+
+Há duas bibliotecas para utilizadas por esses micro-serviços, o standard logging que é responsável por todos os tipos de loggers e o handler exception pque trata de exceções customizadas. 
 
 ##### 1.2.1 Menu microservice product
 
