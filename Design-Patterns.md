@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |16/11/2018|0.1|Criação da primeira versão|[Filipe Dias](https://github.com/filypsdias)|
+|23/11/2018|0.2|Adição de Padrões de Projeto|[Filipe Dias](https://github.com/filypsdias)|
 
 ## 1: Introdução
 ### 1.1	Finalidade
