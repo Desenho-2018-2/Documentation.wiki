@@ -14,6 +14,7 @@
 |23/11/2018|1.1|Incluindo diagramas do microservice product|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
 |23/11/2018|1.2|Incluindo diagramas do logger e handle exception|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
 |23/11/18|1.3|Inserindo diagrama de componentes do sistema|[Cleber junior](https://github.com/cjjcastro)|
+|23/11/18|1.3|Inserindo diagrama de casos de uso|[Cleber junior](https://github.com/cjjcastro)|
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -82,6 +83,10 @@ ____
 ## 1 - Visão de Casos de Usos
 
 <!-- Coloque os casos de uso -->
+![Diagrama de Casos de Uso Versão 3](image/use_case_final.jpg)
+
+- [Especificação de casos de uso](https://github.com/Desenho-2018-2/Documentation/wiki/Especificacao-de-caso-de-uso)
+- [Cenários](https://github.com/Desenho-2018-2/Documentation/wiki/scenario)
 
 ### 1.1 Tasker
 
