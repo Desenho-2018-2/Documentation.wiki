@@ -2,6 +2,7 @@
 |----|---------|-----|   
 |22/09/2018|Criando o documento|[Cleber Castro](https://github.com/cjjcastro)|
 |01/10/2018|Adição de léxicos ao documento e melhora na descrição dos léxicos|[Mateus Nóbrega](https://github.com/mateusnr)| 
+|23/11/2018|Adição de léxicos ao documento|[Mateus Nóbrega](https://github.com/mateusnr)| 
 
 <br/><br/>
 
@@ -11,13 +12,14 @@
 2. Caixa
 3. Cardápio
 4. Cliente
-5. Conta
-6. Cozinha
-7. Fazer um pedido
-8. Fechar a mesa
-9. Garçom
-10. Pedido
-11. Prato
+5. Comanda
+6. Conta
+7. Cozinha
+8. Fazer um pedido
+9. Fechar a mesa
+10. Garçom
+11. Pedido
+12. Prato
 
 <br/>
 
@@ -61,6 +63,14 @@
 |**Impacto(s):**|O cliente pode realizar pedidos ao garçom.<br/>O cliente pode escolher uma mesa dentre as que estão disponíveis.|
 |**Sinônimos:**||
 
+### Comanda
+
+|**Nome:**|Comanda|
+|:-------:|:----|
+|**Noção:**|Uma lista de todos os pedidos feitos por um determinado cliente em uma determinada mesa.|
+|**Classificação:**|Objeto|
+|**Impacto(s):**|O cliente agora pode pagar o que foi pedido apenas por ele com sua comanda.|
+|**Sinônimos:**||
 
 ### Conta
 
