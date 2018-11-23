@@ -10,18 +10,57 @@ Tal documento objetiva apresentar uma visão geral dos padrões de projeto que f
 Os padrões serão apresentados em sua forma original e em sua forma adaptada ao software. Após isso, terá uma explicação de como o próprio foi aplicado no software.
 
 ## 2: Padrões
-### Composite
+### 2.1 Composite
 
-#### Forma original:
+#### 2.11 Forma original:
 
 <img src="image/designpatterns/OriginalComposite.png" width="500px">
 
-#### Forma adaptada:
+#### 2.12 Forma adaptada:
 
 <img src="image/designpatterns/Composite.png" width="500px">
 
-#### Explicação:
+#### 2.13 Explicação:
 
 O padrão de projeto Composite nada mais é do que uma composição de objetos que possuem um mesmo nível hierárquico. Sabe-se que um cardápio é uma composição de vários produtos. Com isso, pode-se aplicar o Composite no PickEat ao desenvolver o Cardápio (Menu). 
 Nota-se que a interface *__Product__* define a operação que todos os variados produtos deverão implementar. Observa-se também que a classe __Menu__ possui uma lista (List<Products>) de vários produtos. Caso seja necessário inserir um produto no cardápio, basta ulitizar uma operação de __add__. Para remover, __remove__. 
+
+### 2.2 Builder
+
+#### 2.21 Forma original:
+
+<img src="image/designpatterns/OriginalBuilder.png" width="500px">
+
+#### 2.21 Forma adaptada:
+
+<!-- <img src="image/designpatterns/Composite.png" width="500px"> -->
+
+#### 2.23 Explicação:
+
+
+### 2.3 Factory Method
+
+#### 2.31 Forma original:
+
+<img src="image/designpatterns/OriginalFactoryMethod.png" width="500px">
+
+#### 2.32 Forma adaptada:
+
+<!-- <img src="image/designpatterns/Composite.png" width="500px"> -->
+
+#### 2.33 Explicação:
+
+
+### 2.4 Template Method
+
+#### 2.41 Forma original:
+
+<img src="image/designpatterns/OriginalTemplateMethod.png" width="500px">
+
+#### 2.42 Forma adaptada:
+
+<!-- <img src="image/designpatterns/Composite.png" width="500px"> -->
+
+#### 2.43 Explicação:
+
 
