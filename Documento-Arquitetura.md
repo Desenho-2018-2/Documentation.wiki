@@ -110,15 +110,15 @@ Estes microserviços utilizam dos padrões arquiteturais *Composite* para a cria
 
 1. Diagrama de Pacote
 
-![Diagrama de pacote product type](image/menu/diagrama-pacote-product.png)
+![Diagrama de pacote product](image/menu/diagrama-pacote-product.png)
 
 2. Diagrama de classe 
 
-![Diagrama de classe product type](image/menu/diagrama-classe-product.png)
+![Diagrama de classe product](image/menu/diagrama-classe-product-type.png)
 
 3. Diagrama de componente
 
-![Diagrama de component product type](image/menu/product-modulo.png)
+![Diagrama de component product](image/menu/product-modulo.png)
 
 
 ##### 1.2.1 Menu microservice product type
