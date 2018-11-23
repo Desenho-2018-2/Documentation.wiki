@@ -8,7 +8,7 @@
 ## 1. Introdução
 
 <p align="justify">
-O documento de visão tem como objetivo definir as necessidades e recursos da aplicação PickIt, preocupando-se em analisar as razões que levam à essas necessidades.
+O documento de visão tem como objetivo definir as necessidades e recursos da aplicação PickEat, preocupando-se em analisar as razões que levam à essas necessidades.
 </p>
 
 ## 2. Posicionamento
