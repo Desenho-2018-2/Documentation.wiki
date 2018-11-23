@@ -53,9 +53,7 @@
 
  <img src="./image/spring-boot.png" width=500px>
 
-        6. VueJS para desenvolvimento de FrontEnd
-
-<img src="./image/vue.png" width=300px>
+        6. Django Templates para desenvolvimento de FrontEnd
 
         7. GitHub para controle de versão.
 
