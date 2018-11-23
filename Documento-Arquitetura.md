@@ -62,8 +62,8 @@ __V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ n
 |Façade|Fachada para acesso a métodos de CRUD|[Menu](https://github.com/Desenho-2018-2/Menu)|[menu-microservice-product-type](https://github.com/Desenho-2018-2/Menu/blob/master/menu-microservice-product-type/src/main/java/br/com/menu/microservice/product/type/controller/ProductTypeController.java) e [menu-microservice-product](https://github.com/Desenho-2018-2/Menu/blob/master/menu-microservice-product/src/main/java/br/com/menu/microservice/product/controller/ProductController.java)|
 |Observer|x|x|x|
 |State|x|x|x|
-|Factory Method| Fábrica para criação de logger|[Menu](https://github.com/Desenho-2018-2/Menu)|[standard-logging](https://github.com/Desenho-2018-2/Menu/tree/master/standard-logging)|
-|Template Method| Template para criação de logger|[Menu](https://github.com/Desenho-2018-2/Menu)|[standard-logging](https://github.com/Desenho-2018-2/Menu/tree/master/standard-logging)|
+|Factory Method| Fábrica para criação de logger|[Menu](https://github.com/Desenho-2018-2/Menu)|[standard-logging](https://github.com/Desenho-2018-2/Menu/blob/master/standard-logging/src/main/java/br/com/menu/standard/logging/MenuLoggerFactory.java)|
+|Template Method| Template para criação de logger|[Menu](https://github.com/Desenho-2018-2/Menu)|[standard-logging](https://github.com/Desenho-2018-2/Menu/blob/master/standard-logging/src/main/java/br/com/menu/standard/logging/MenuLogger.java)|
 |Composite|Criação de um cardápio de vários produtos|[Menu](https://github.com/Desenho-2018-2/Menu)|[Composite](https://github.com/Desenho-2018-2/Documentation/wiki/Design-Patterns#forma-adaptada)
 
 ### 3.2 GRASP
