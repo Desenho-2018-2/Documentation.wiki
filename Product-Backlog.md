@@ -1,6 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|23/11/2018|0.1|Criação e edição do documento|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
+|23/11/2018|0.1|Criação e edição do documento|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda) e [Mateus Nóbrega](https://github.com/mateusnr)|
 
 ### Segue o Product Backlog da aplicação PickEat
 
