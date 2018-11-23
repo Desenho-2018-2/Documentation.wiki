@@ -1,6 +1,9 @@
 ## Desenho e Arquitetura de Software 2018-2
 
+<p align="center">
 <img src="image/logo.png" width="500px">
+</p>
+
 
 ### Equipe 
 
