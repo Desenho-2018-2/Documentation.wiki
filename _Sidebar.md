@@ -27,12 +27,6 @@ ________
 * [[Product Backlog | backlog]]
 * [[NFR | nfr]]
 
-**Análise**
-* [[Inspeção | inspecao]]
-
-**Pós-rastreabilidade**
-* [[Matriz de pós-rastreabilidade | traceability-matrix]]
-
 ________
 
 ## [[Dinâmica II | Dinamica-II]]
