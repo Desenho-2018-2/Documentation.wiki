@@ -37,7 +37,6 @@ ________
 
 ## [[Dinâmica III | Dinamica-III]]
 
-* [[Modelagem do banco de dados | Modelo-Entidade-Relacionamento]]
 * [[Documento de Arquitetura | Documento-Arquitetura]]
 
 ## [[Dinâmica IV | Dinamica-IV]]
