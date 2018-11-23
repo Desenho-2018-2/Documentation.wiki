@@ -69,13 +69,13 @@
  <img src="./image/Arquitetura.png" width=1500px>
 
  * ## Documento de Visão
-    * Disponível [aqui]()
+    * Disponível [aqui](https://github.com/Desenho-2018-2/Documentation/wiki/Documento-de-Visao)
  * ## 5W2H
     * Disponível [aqui](https://github.com/Desenho-2018-2/Documents/wiki/5W2H)
  * ## Diagrama Causa - Efeito
-    * Disponível [aqui]()
+    * Disponível [aqui](https://github.com/Desenho-2018-2/Documentation/wiki/Diagrama-de-causa-e-efeito)
  * ## RichPicture's
-    * Disponível [aqui]()
+    * Disponível [aqui](https://github.com/Desenho-2018-2/Documentation/wiki/richpicture)
  
 
 
