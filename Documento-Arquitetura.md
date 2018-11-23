@@ -70,6 +70,11 @@ __V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ n
 
 ### 3.2 GRASP
 
+|GRASP|Descrição|
+|----|------|
+|Polimorfismo|Uso de relações de classes pais e filhas com reaproveitamento por semelhança|
+|Alta coesão|Destinar responsabilidade única para cada classe e realizar isso de maneira satisfatória.|
+
 ## 4: Requisitos e Restrições Arquiteturais
 ### 4.1 Pickeat
 |Requisito|Ferramenta/Solução|
