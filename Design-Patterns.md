@@ -33,11 +33,7 @@ Nota-se que a interface *__Product__* define a operação que todos os variados 
 
 <img src="image/designpatterns/OriginalBuilder.png" width="500px">
 
-#### 2.21 Forma adaptada:
-
-<!-- <img src="image/designpatterns/Composite.png" width="500px"> -->
-
-#### 2.23 Explicação:
+#### 2.22 Explicação:
 
 O padrão Builder é um padrão de projeto de software comum que é usado para encapsular a lógica de construção de um objeto. 
 
@@ -49,11 +45,7 @@ No projeto, ele é usado no repositório Menu, na bilioteca handler-exception, p
 
 <img src="image/designpatterns/OriginalFactoryMethod.png" width="500px">
 
-#### 2.32 Forma adaptada:
-
-<!-- <img src="image/designpatterns/Composite.png" width="500px"> -->
-
-#### 2.33 Explicação:
+#### 2.32 Explicação:
 
 O Factory Method define uma interface para criar um objeto, mais deixa que as subclasses decidam qual classe instânciar. 
 
@@ -65,10 +57,18 @@ O repositório Menu utiliza esse padrão para a criação de Logger. Entende-se 
 
 <img src="image/designpatterns/OriginalTemplateMethod.png" width="500px">
 
-#### 2.42 Forma adaptada:
-
-<!-- <img src="image/designpatterns/Composite.png" width="500px"> -->
-
-#### 2.43 Explicação:
+#### 2.42 Explicação:
 
 O padrão de projeto Template descreve uma ordem de execução de diversos métodos de um sistema. Em uma operação de *Logger*, entende-se que há uma importância na execução de métodos que definem como mensagens serão gravadas. Levando tal fato em consideração, pode-se utilizar o padrão de projeto Template para definir como e qual a ordem das mensagens que serão gravadas no *Logger*.
+
+### 2.5 Facade
+
+#### 2.51 Forma original:
+
+<img src="image/designpatterns/facade.jpg" width="500px">
+
+#### 2.52 Explicação:
+
+O Padrão de Projeto Facade oculta toda a complexidade de uma ou mais classes através de uma Facade (Fachada). A intenção desse Padrão de Projeto é simplificar uma interface. 
+
+As controllers dos micro-serviços no repositório Menu funcionam como uma fachada. Elas recebem uma requisição HTTP e enviam a mensagem para um serviço que irá executar toda a complexidade da ação e as regras de negócio.
