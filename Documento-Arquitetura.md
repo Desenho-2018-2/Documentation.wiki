@@ -9,7 +9,7 @@
 |21/11/2018|0.6|Adicionando diagrama de classes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
 |21/11/2018|0.7|Adicionando diagrama de estados do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
 |22/11/2018|0.8|Atualizando Visão Lógica do Microserviço Menu|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
-
+|23/11/2018|0.8|Incluindo padrões de projeto usados no Menu|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
 
 ## 1: Introdução
 ### 1.1	Finalidade
