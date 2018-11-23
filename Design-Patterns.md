@@ -1,7 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |16/11/2018|0.1|Criação da primeira versão|[Filipe Dias](https://github.com/filypsdias)|
-|23/11/2018|0.2|Adição de Padrões de Projeto|[Filipe Dias](https://github.com/filypsdias)|
+|23/11/2018|0.2|Adição de Padrões de Projeto|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
+|23/11/2018|0.3|Adição de explicações de Padrões de Projeto|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -64,4 +65,4 @@ Nota-se que a interface *__Product__* define a operação que todos os variados 
 
 #### 2.43 Explicação:
 
-
+O padrão de projeto Template descreve uma ordem de execução de diversos métodos de um sistema. Em uma operação de *Logger*, entende-se que há uma importância na execução de métodos que definem como mensagens serão gravadas. Levando tal fato em consideração, pode-se utilizar o padrão de projeto Template para definir como e qual a ordem das mensagens que serão gravadas no *Logger*.
