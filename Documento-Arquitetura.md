@@ -15,6 +15,7 @@
 |23/11/2018|1.2|Incluindo diagramas do logger e handle exception|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
 |23/11/18|1.3|Inserindo diagrama de componentes do sistema|[Cleber junior](https://github.com/cjjcastro)|
 |23/11/18|1.3|Inserindo diagrama de casos de uso|[Cleber junior](https://github.com/cjjcastro)|
+|23/11/18|1.3|Inserindo diagrama de pacotes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -93,7 +94,9 @@ ____
 - [Especificação de casos de uso](https://github.com/Desenho-2018-2/Documentation/wiki/Especificacao-de-caso-de-uso)
 - [Cenários](https://github.com/Desenho-2018-2/Documentation/wiki/scenario)
 
-### 1.1 Tasker
+## 2 - Visão lógica
+
+### 2.1 Tasker
 
 O microserviço de gerenciamento de ordens nomeado de *Tasker* provê a implementação da fila de um restaurante bem como o serviço de notificação de pedidos prontos.
 
@@ -101,22 +104,22 @@ O **Tasker** é implementando utilizando o estilo arquitetural *MTV* no *framewo
 
 Este microserviço utiliza dos padrões arquiteturais *Template Method* e *State* para gerenciar a transição entre os pedidos bem como o padrão arquitetural *Observer* para realizar a notificação quando um pedido transita do estado *Cooking* para *Done*. Mais detalhes sobre a transição dos estados na fila está detalhado no *Diagrama de estados* do microserviço.
 
-#### 1.11 Diagrama de estados de uma Ordem da fila 
+#### 2.11 Diagrama de estados de uma Ordem da fila
 
 ![Diagrama de Estados](image/tasker_architecture/state_diagram_tasker.png)
 
 
-#### 1.12 Diagrama de classes da camada de modelos
+#### 2.12 Diagrama de classes da camada de modelos
 
 ![Diagrama de classes da camada model](image/tasker_architecture/class_diagram_tasker_model.png)
 
-#### 1.13 Diagrama de classes da camada de visualização
+#### 2.13 Diagrama de classes da camada de visualização
 <!-- deixe esta tag assim, geralmente ninguém consegue ver o diagrama e dessa forma irá ocupar o máximo possível da tela -->
 ![Diagrama de classes da camada view](image/tasker_architecture/class_diagram_tasker_view.png)
 
-### 1.2 Menu
+### 2.2 Menu
 
-*Menu* apresenta dois microserviços: *menu-microservice-product* e *menu-microservice-product-type*. Ambos proveem a implementação de um cadastro de produtos e seus respectivos cardápios em um restaurante. 
+*Menu* apresenta dois microserviços: *menu-microservice-product* e *menu-microservice-product-type*. Ambos proveem a implementação de um cadastro de produtos e seus respectivos cardápios em um restaurante.
 
 **Menu** é implementado utilizando o estilo arquitetural *MVC*, apresentado pela *framework* Spring Boot. Por se tratar de uma *REST API*, a camada de *VIEW* não é implementada.
 
@@ -124,15 +127,15 @@ Estes micro-serviços utilizam dos padrões arquiteturais *Composite* para a cri
 
 O product type é responsável pelo CRUD de tipos de produtos (suco, petiscos, refeição etc) e o product é responsável pelo CRUD de produtos (suco de laranja, porção de carne de sol etc).
 
-Há duas bibliotecas para utilizadas por esses micro-serviços, o standard logging que é responsável por todos os tipos de loggers e o handler exception pque trata de exceções customizadas. 
+Há duas bibliotecas para utilizadas por esses micro-serviços, o standard logging que é responsável por todos os tipos de loggers e o handler exception pque trata de exceções customizadas.
 
-##### 1.2.1 Menu microservice product
+##### 2.2.1 Menu microservice product
 
 1. Diagrama de Pacote
 
 ![Diagrama de pacote product](image/menu/diagrama-pacote-product.png)
 
-2. Diagrama de classe 
+2. Diagrama de classe
 
 ![Diagrama de classe product](image/menu/diagrama-classe-product.png)
 
@@ -141,13 +144,13 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 ![Diagrama de component product](image/menu/product-modulo.png)
 
 
-##### 1.2.1 Menu microservice product type
+##### 2.2.1 Menu microservice product type
 
 1. Diagrama de Pacote
 
 ![Diagrama de pacote product type](image/menu/diagrama-pacote-product-type.png)
 
-2. Diagrama de classe 
+2. Diagrama de classe
 
 ![Diagrama de classe product type](image/menu/diagrama-classe-product-type.png)
 
@@ -155,23 +158,20 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 
 ![Diagrama de component product type](image/menu/product-type-modulo.png)
 
-##### 1.2.1 Handler exception
+##### 2.2.1 Handler exception
 
 1. Diagrama de classe
 
 ![Diagrama de classe handler exception](image/menu/diagrama-classe-handler-exception.png)
 
 
-##### 1.2.1 Menu logger
+##### 2.2.1 Menu logger
 
 1. Diagrama de classe
 
 ![Diagrama de classe logger](image/menu/diagrama-classe-logger.png)
 
-### 1.3 Orders
-
-## 2 - Visão Lógica
-<!-- Coloquem os respectivos diagramas de classes-->
+### 3.3 Orders
 
 ## 3 - Visão de Desenvolvimento
 
@@ -179,6 +179,10 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 <!-- Coloquem os diagramas de pacotes e aqui também se encaixa o diagrama de componente do sistema -->
 
 ![component_diagram](image/components_diagram.jpg)
+
+### 3.2 - Diagramas de pacotes
+
+![Tasker package](image/package_tasker.png)
 
 ### Referências
 ____________________
