@@ -11,6 +11,8 @@
 |22/11/2018|0.8|Atualizando Visão Lógica do Microserviço Menu|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
 |23/11/2018|0.9|Incluindo padrões de projeto usados no Menu|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
 |23/11/2018|1.0|Incluindo diagramas do microservice product type|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
+|23/11/2018|1.1|Incluindo diagramas do microservice product|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
+|23/11/2018|1.2|Incluindo diagramas do logger e handle exception|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -114,7 +116,7 @@ Estes microserviços utilizam dos padrões arquiteturais *Composite* para a cria
 
 2. Diagrama de classe 
 
-![Diagrama de classe product](image/menu/diagrama-classe-product-type.png)
+![Diagrama de classe product](image/menu/diagrama-classe-product.png)
 
 3. Diagrama de componente
 
@@ -123,11 +125,30 @@ Estes microserviços utilizam dos padrões arquiteturais *Composite* para a cria
 
 ##### 1.2.1 Menu microservice product type
 
+1. Diagrama de Pacote
+
+![Diagrama de pacote product type](image/menu/diagrama-pacote-product-type.png)
+
+2. Diagrama de classe 
+
+![Diagrama de classe product type](image/menu/diagrama-classe-product-type.png)
+
+3. Diagrama de componente
+
+![Diagrama de component product type](image/menu/product-type-modulo.png)
+
 ##### 1.2.1 Handler exception
+
+1. Diagrama de classe
+
+![Diagrama de classe handler exception](image/menu/diagrama-classe-handler-exception.png)
+
 
 ##### 1.2.1 Menu logger
 
+1. Diagrama de classe
 
+![Diagrama de classe logger](image/menu/diagrama-classe-logger.png)
 
 ### 1.3 Orders
 
