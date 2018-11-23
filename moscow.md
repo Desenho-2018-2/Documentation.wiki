@@ -13,7 +13,7 @@
 * Could have: funcionalidades que poderiam ter no sistema.
 * Won't have: funcionalidades que não vão ter no sistema na entrega, mas poderão ser incluídos.
 
-[![](./image/moscow.png)](./image/moscow.png)
+![MOSCOW](image/moscow.png)
 
 ## Referências:
 
