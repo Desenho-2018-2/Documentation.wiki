@@ -8,12 +8,11 @@
 30/09/2018 | Adição dos cenários do Gerente| Felipe Borges
 30/09/2018 | Adição dos cenários do Garçom| Felipe Borges
 20/10/2018 | Correções e adições | Felipe Borges
-
-
+23/11/2018 | Retirando Cenários do gerente | Felipe Borges
+23/11/2018 | Adicionando novos cenários | Felipe Borges
 
 #### Index
 ___
-
 
 1. Cliente
 
@@ -26,25 +25,18 @@ ___
 
   * [Receber pedido](#cb_receber_pedido)
   * [Notificar pedidos prontos](#cb_notificar_pedidos_prontos)
-  * [Notificar termino de ingredientes](#cb_notificar_termino_de_ingredientes)
 
-3. Gerente
-
-  * [Receber notificações de mesas abertas](#g_receber_notificacao_de_mesas_abertas)
-  * [Receber notificações de fechamento de mesas](#g_receber_notificacao_de_fechamento_de_mesas)
-  * [Receber notificações de pagamento](#g_receber_notificao_de_pagamento)
-  * [Chamar garçons](#g_chamar_garcons)
-
-4. Garçom
+3. Garçom
 
   * [Abrir mesa](#ga_abrir_mesa)
   * [Fechar mesa](#ga_fechar_mesa)
   * [Pegar pedido pronto](#ga_pegar_pedido_pronto)
+  * [Entregar pedidos ao mesmo tempo](#ga_entregar_pedidos_mesa)
+  * [Realizar um pedido](#ga_realizar_pedido)
 
 
 #### Cliente
 ____
-
 
 **Título** | <a name= "c_solicitar_pedido"> Solicitar pedido </a>
 -- | --
@@ -94,66 +86,17 @@ ___
 **Exceção** | C1: Caso o cliente cancele o pedido o pedido é retirado
 **Episódios** | O pedido é colocado na fila da cozinha [C1]. <br> O cozinheiro coloca o pedido em progresso.
 
-**Título** | <a name = "cb_notificar_pedidos_prontos" > Notificar pedidos prontos </a>
+**Título** | <a name = "cb_notificar_pedidos_prontos"> Notificar pedidos prontos </a>
 --|--
 **Objetivo** | Demonstrar como é o fluxo da aplicação quando o pedido é feito
 **Contexto** | Pedido ter sido recebido pelo cliente e concluido
 **Exceção** | Não se aplica
 **Episódios** | O cozinheiro conclui o pedido. <br> O cozinheiro notifica pelo aplicativo que o pedido está pronto. <br> O gerente e garçom é notificado. <br>
 
-**Título** | <a name="cb_notificar_termino_de_ingredientes"> Notificar término de ingredientes </a>
--- | --
-**Objetivo** | Demonstrar como o cozinheiro poderá notificar a falta de ingredientes
-**Contexto** | Cozinha em operação
-**Autores** | Cozinheiros
-**Recurso** | Aplicação funcionando no terminal da cozinha
-**Exceção** | Não se aplica
-**Episódios** | O cozinheiro identifica que acabou um ingrediente. <br> O cozinheiro via aplicativo marca aquele ingrediente como em falta. <br> O aplicativo se encarrega de tirar todos as receitas que tinham esse ingrediente do cardapio principal.
-
-#### Gerente
-____
-
-**Título** | <a name="g_receber_notificacao_de_mesas_abertas"> Receber notificações de mesas abertas </a>
--- | --
-**Objetivo** | Demonstrar o fluxo de notificações das mesas abertas pelo gerente
-**Contexto** | Aplicativo em operação no restaurante
-**Autores** | Gerente e Garçom
-**Recurso** | Aplicação em sistemas terminais funcionando
-**Exceção** | Não se aplica
-**Episódios** | O garçom abre uma mesa. <br> O gerente é notificado dessa abertura em seu sistema.
-
-**Título** | <a name = "g_receber_notificacao_de_fechamento_de_mesas" > Receber notificações de fechamento de mesas </a>
--- | --
-**Objetivo** | Demonstrar o fluxo de notificações das mesas fechadas pelo gerente
-**Contexto** | Aplicativo em operação no restaurante
-**Autores** | Gerente e Garçom
-**Recurso** | Aplicação em sistemas terminais funcionando
-**Exceção** | Não se aplica
-**Episódios** | O garçom fecha uma mesa. <br> O gerente é notificado do fechamento dessa mesa em seu sistema.
-
-
-**Título** | <a name= "g_receber_notificao_de_pagamento"> Receber notificaçõesde de pagamento das mesas </a>
--- | --
-**Objetivo** | Demonstrar o fluxo de notificações dos pagamentos das mesas para o gerente
-**Contexto** | Aplicativo em operação no restaurante
-**Autores** | Gerente e Garçom
-**Recurso** | Aplicação em sistemas terminais funcionando
-**Exceção** | Não se aplica
-**Episódios** | O cliente realiza o pagamento para um garçom. <br> O gerente é notificado dessa ação em seu sistema.
-
-**Título** | <a name="g_chamar_garcons"> Gerente chamar garçons </a>
--- | --
-**Objetivo** | Demonstrar de chamada dos garçons pelo gerente
-**Contexto** | Aplicativo em operação no restaurante
-**Autores** | Gerente e Garçom
-**Recurso** | Aplicação em sistemas terminais funcionando
-**Exceção** | Não se aplica
-**Episódios** | O gerente notifica pelo aplicativo a chamada do garçom. <br> O garçom é notificado dessa chamada.
-
 #### Garçom
 ____
 
-**Título** | <a name="ga_abrir_mesa"> Garçom abrindo a mesa </a>
+**Título** | <a name="ga_abrir_mesa"> Abrindo a mesa </a>
 -- | --
 **Objetivo** | Demonstrar fluxo de um garçom abrindo a mesa pelo aplicativo
 **Contexto** | Aplicativo em operação no restaurante
@@ -172,6 +115,14 @@ ____
 **Exceção** | C1: Caso o pagamento não tenha sido feito o aplicativo solicitará para o garçom a coleta do pagamento.
 **Episódios** | O cliente chama o garçom. <br> O garçom vem para o atendimento do cliente. <br> O cliente solicita o fechamento da mesa. <br> O garçom fecha a mesa pelo aplicativo [C1].
 
+**Título** | <a name="ga_entregar_pedidos_mesa"> Entregar os pedidos da mesa ao mesmo tempo</a>
+-- | --
+**Objetivo** | Mostrar o fluxo de entrega de uma mesa de um Garçom
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Garçom e Cozinha
+**Recurso** | Aplicação em sistemas terminais funcionando
+**Exceção** | C1: Caso o pagamento o cliente solicite a entrega separada ela será feita uma a uma.
+**Episódios** | A cozinha faz todos os pedidos na comanda de uma mesa. <br> O garçom é notificado sobre os pedidos prontos <br> O garçom entrega todos os pedidos da mesa juntos.
 
 **Título** | <a name="ga_pegar_pedido_pronto"> Pegar o pedido </a>
 -- | --
@@ -181,3 +132,12 @@ ____
 **Recurso** | Aplicação em sistemas terminais funcionando e pedido pronto.
 **Exceção** | Não se aplica
 **Episódios** | O gerente ou a Cozinha notifica que o pedido está pronto. <br> O garçom é notificado via aplicativo. <br> O garçom assina que irá buscar o pedido. <br> O garçom busca o pedido.
+
+**Título** | <a name="ga_realizar_pedido"> Realizar pedido </a>
+-- | --
+**Objetivo** | Demonstrar o fluxo do garçom registrando um pedido no sistema
+**Contexto** | Aplicativo em operação no restaurante
+**Autores** | Garçom e Client
+**Recurso** | Aplicação em sistemas terminais funcionando.
+**Exceção** | Não se aplica
+**Episódios** | O Cliente solicita a presença do garçom. <br> O garçom coleta o pedido e realiza as operações necessárias para gerar a comanda.
