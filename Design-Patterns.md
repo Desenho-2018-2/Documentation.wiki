@@ -39,6 +39,9 @@ Nota-se que a interface *__Product__* define a operação que todos os variados 
 
 #### 2.23 Explicação:
 
+O padrão Builder é um padrão de projeto de software comum que é usado para encapsular a lógica de construção de um objeto. 
+
+No projeto, ele é usado no repositório Menu, na bilioteca handler-exception, para criar o objeto complexo Exception Response, que guarda as informações de uma exceção.
 
 ### 2.3 Factory Method
 
@@ -52,6 +55,9 @@ Nota-se que a interface *__Product__* define a operação que todos os variados 
 
 #### 2.33 Explicação:
 
+O Factory Method define uma interface para criar um objeto, mais deixa que as subclasses decidam qual classe instânciar. 
+
+O repositório Menu utiliza esse padrão para a criação de Logger. Entende-se que podem ter diversos tipos de Logger, porém no projeto tem-se apenas um, inicialmente. Com isso, uma fábrica é utilizada na criação de um tipo de logger. 
 
 ### 2.4 Template Method
 
