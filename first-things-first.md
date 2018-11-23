@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor(es)|
 |--|--|--|--|
-|05/09/2018|1.0|Primeira versão do Documento|Mateus Nóbrega|
-|23/09/2018|2.0|Adicionada segunda versão do documento|Mateus Nóbrega|
+|05/09/2018|1.0|Primeira versão do documento|[Mateus Nóbrega](https://github.com/mateusnr)|
+|23/09/2018|2.0|Adicionada segunda versão do documento|[Mateus Nóbrega](https://github.com/mateusnr)|
 
 <br/>
 <br/>
@@ -9,6 +9,10 @@
 ## First Things First
 
 ### Versão I
+
+Essa versão implica a prioridade das funcionalidades com todas as funcionalidades especificadas aqui no nosso escopo.
+
+<br/>
 
 |  **Peso Relativo** | 2.5 | 2 | - | - | 1 | - | 0.75 | - | - |
 |  :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
@@ -30,6 +34,10 @@
 <br/>
 
 ### Versão II
+
+Na segunda versão do documento, a prioridade de algumas funcionalidades foi reduzida devido à redução do escopo do nosso projeto. Baseado nisso, nos reunimos, pensamos nos custos das funcionalidades do nosso projeto principal e do que a gente precisava e assim definimos o escopo e as funcionalidades que iríamos cobrir. Assim, ajustamos o documento, para que o mesmo fique de acordo com o que o grupo pretendeu realizar.
+
+<br/>
 
 |  **Peso Relativo** | 2.5 | 2 | - | - | 1 | - | 0.75 | - | - |
 |  :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
