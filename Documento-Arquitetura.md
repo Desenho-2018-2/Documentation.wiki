@@ -59,7 +59,7 @@ __V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ n
 |Padrão GOFs|Forma Aplicada|Repositório Aplicado|Aplicação|
 |-----------|--------------|---------------|----|
 |Builder|Criação de um objeto de erro Exception Response|[Menu](https://github.com/Desenho-2018-2/Menu)|[handler-exception](https://github.com/Desenho-2018-2/Menu/blob/master/handler-exception/src/main/java/br/com/menu/handle/exception/dto/ExceptionResponse.java)|
-|Façade|Fachada para acesso a métodos de CRUD|[Menu](https://github.com/Desenho-2018-2/Menu)|[menu-microservice-product-type](https://github.com/Desenho-2018-2/Menu/tree/master/menu-microservice-product-type) e [menu-microservice-product](https://github.com/Desenho-2018-2/Menu/tree/master/menu-microservice-product)|
+|Façade|Fachada para acesso a métodos de CRUD|[Menu](https://github.com/Desenho-2018-2/Menu)|[menu-microservice-product-type](https://github.com/Desenho-2018-2/Menu/blob/master/menu-microservice-product-type/src/main/java/br/com/menu/microservice/product/type/controller/ProductTypeController.java) e [menu-microservice-product](https://github.com/Desenho-2018-2/Menu/blob/master/menu-microservice-product/src/main/java/br/com/menu/microservice/product/controller/ProductController.java)|
 |Observer|x|x|x|
 |State|x|x|x|
 |Factory Method| Fábrica para criação de logger|[Menu](https://github.com/Desenho-2018-2/Menu)|[standard-logging](https://github.com/Desenho-2018-2/Menu/tree/master/standard-logging)|
