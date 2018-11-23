@@ -22,6 +22,8 @@
 
 ### Versão II
 
+Na segunda versão do documento, a prioridade de algumas funcionalidades foi reduzida devido à redução do escopo do nosso projeto. Baseado nisso, nos reunimos, definimos o escopo e as funcionalidades que iríamos cobrir e assim ajustamos o documento, para que o mesmo fique de acordo com o que o grupo pretendeu realizar.
+
 ![MoSCoW](image/moscow.jpg)
 
 <br/>
