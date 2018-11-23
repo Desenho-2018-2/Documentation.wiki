@@ -13,6 +13,7 @@
 |23/11/2018|1.0|Incluindo diagramas do microservice product type|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
 |23/11/2018|1.1|Incluindo diagramas do microservice product|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
 |23/11/2018|1.2|Incluindo diagramas do logger e handle exception|[Amanda Pires](https://github.com/pAmanda) e [Filipe Dias](https://github.com/filypsdias)|
+|23/11/18|1.3|Inserindo diagrama de componentes do sistema|[Cleber junior](https://github.com/cjjcastro)|
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -164,19 +165,10 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 
 ## 3 - Visão de Desenvolvimento
 
+### 3.1 - Diagrama de componentes
 <!-- Coloquem os diagramas de pacotes e aqui também se encaixa o diagrama de componente do sistema -->
 
-### 3.1 Tasker
-### 3.2 Menu
-### 3.3 Orders
-
-## 4 - Visão Fisica
-
-<!-- Isso não diz respeito aos microserviços individuais e sim ao sistema como um todo -->
-
-## 5 - Visão de Processos
-
-<!-- Não sabemos se usaremos essa secção ainda -->
+![component_diagram](image/components_diagram.jpg)
 
 ### Referências
 ____________________
