@@ -3,6 +3,7 @@
 |16/11/2018|0.1|Criação da primeira versão|[Filipe Dias](https://github.com/filypsdias)|
 |23/11/2018|0.2|Adição de Padrões de Projeto|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
 |23/11/2018|0.3|Adição de explicações de Padrões de Projeto|[Filipe Dias](https://github.com/filypsdias) e [Amanda Pires](https://github.com/pAmanda)|
+|23/11/2018|0.4|Inserindo explicação do padrão de projeto state|[Cleber Junior|(https://github.com/cjjcastro)
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -84,4 +85,4 @@ O padrão state permite que um objeto altere o seu comportamento quando o seu es
 
 ![state_template](image/state_template.png)
 
-O padrão state foi utilizado no microserviço Tasker para executar ações expecíficas que um pedido pode ter a depender do seu estado atual e pode ser encontrada [aqui](https://github.com/Desenho-2018-2/Tasker/blob/devel/tasker/Orders/views/state.py).
+O padrão state foi utilizado no microserviço Tasker para executar ações expecíficas que um pedido pode ter a depender do seu estado atual e pode ser encontrada [aqui](https://github.com/Desenho-2018-2/Tasker/blob/devel/tasker/Orders/views/state.py), como as ações executadas seguem um sequência o padrão de projeto Template Method também foi utilizado.
