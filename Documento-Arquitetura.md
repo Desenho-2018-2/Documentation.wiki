@@ -101,11 +101,14 @@ As tables abaixos apresentam os padrões arquiteturais que implementamos no proj
 |-----------|--------------|---------------|----|
 |Builder|Criação de um objeto de erro Exception Response|[Menu](https://github.com/Desenho-2018-2/Menu)|[handler-exception](https://github.com/Desenho-2018-2/Menu/blob/master/handler-exception/src/main/java/br/com/menu/handle/exception/dto/ExceptionResponse.java)|
 |Façade|Fachada para acesso a métodos de CRUD|[Menu](https://github.com/Desenho-2018-2/Menu)|[menu-microservice-product-type](https://github.com/Desenho-2018-2/Menu/blob/master/menu-microservice-product-type/src/main/java/br/com/menu/microservice/product/type/controller/ProductTypeController.java) e [menu-microservice-product](https://github.com/Desenho-2018-2/Menu/blob/master/menu-microservice-product/src/main/java/br/com/menu/microservice/product/controller/ProductController.java)|
-|Observer|x|x|x|
-|State|x|x|x|
 |Factory Method| Fábrica para criação de logger|[Menu](https://github.com/Desenho-2018-2/Menu)|[standard-logging](https://github.com/Desenho-2018-2/Menu/blob/master/standard-logging/src/main/java/br/com/menu/standard/logging/MenuLoggerFactory.java)|
 |Template Method| Template para criação de logger|[Menu](https://github.com/Desenho-2018-2/Menu)|[standard-logging](https://github.com/Desenho-2018-2/Menu/blob/master/standard-logging/src/main/java/br/com/menu/standard/logging/MenuLogger.java)|
 |Composite|Criação de um cardápio de vários produtos|[Menu](https://github.com/Desenho-2018-2/Menu)|[Composite](https://github.com/Desenho-2018-2/Documentation/wiki/Design-Patterns#forma-adaptada)
+|Observer|Utilizamos o observer para notificar o termino da preparação de um item do menu através de microserviços|Tasker|[view/observer.py](https://github.com/Desenho-2018-2/Tasker/blob/devel/tasker/Orders/views/observer.py)|
+|State|O state foi utilizado em conjunto com o **template method** para realizar a transição entre os estados das ordens da fila|Tasker|[views/state.py](https://github.com/Desenho-2018-2/Tasker/blob/devel/tasker/Orders/views/state.py)|
+|Chain Of Responsability| A cadeia de responsabilidade foi utilizada tanto para dirigir a responsabilidade para a classe do **State** correta quanto para gerenciar a atualização ou o cancelamento de uma ordem da fila| Tasker | [views/chain.py](https://github.com/Desenho-2018-2/Tasker/blob/devel/tasker/Orders/views/chain.py)
+|Adapter| O adapter foi utilizado por meio das classes de Serialização do *Django rest_framework* para transformar requisição HTTP para objetos da model no *Django*.| Tasker| [serializer.py](https://github.com/Desenho-2018-2/Tasker/blob/devel/tasker/Orders/serializers.py)
+|Template Method| O template foi utilizado em conjunto com o **State** para definir o algoritmo de atualização dos estados: busca, modificação e persistencia| Tasker | [views/state.py](https://github.com/Desenho-2018-2/Tasker/blob/devel/tasker/Orders/views/state.py)|  
 
 ### 3.2 GRASP
 
