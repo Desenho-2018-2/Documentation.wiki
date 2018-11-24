@@ -17,6 +17,7 @@
 |23/11/18|1.3|Inserindo diagrama de casos de uso|[Cleber junior](https://github.com/cjjcastro)|
 |23/11/18|1.3|Inserindo diagrama de pacotes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
 |23/11/18|1.4|Organizando diagramas de pacotes que deveriam estar na visão de desenvolvimento|[Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
+|23/11/18|1.5|Adicionando novas referências|[Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
 
 
 ## 1: Introdução
@@ -197,3 +198,9 @@ ____________________
 * 2018-1, Requisitos. Avaiable in: https://github.com/gabrielziegler3/Requisitos-2018-1/wiki
 
 * UML Diagrams. Avaiable in: https://www.uml-diagrams.org/
+
+* KRUCHTEN, Philippe B. The 4+ 1 view model of architecture. IEEE software, v. 12, n. 6, p. 42-50, 1995.
+
+FAKHROUTDINOV, Kirill. UML Diagrams, Components. Disponível em: https://www.uml-diagrams.org/. Acesso em: 23/11/2018 
+
+com autor: SOBRENOME, Nome. Título da matéria. Nome do jornal, cidade de publicação, dia, mês e ano. Seção (se houver). Disponível em: <URL>. Acesso em: dia, mês e ano.
