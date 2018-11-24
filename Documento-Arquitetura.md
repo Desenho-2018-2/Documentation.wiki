@@ -50,7 +50,7 @@ PickEat é um sistema desenvolvido para restaurantes, cujo objetivo é facilitar
 |MVC| Model View Controler|
 |MVT| Model View Template|
 
-## 2: <a name="2" > Estilos arquiteturais </a:
+## 2: <a name="2" > Estilos arquiteturais </a>
 
 Nosso projeto trabalhou com dois estilos arquiteturais, em um nível macro utilizamos a arquitetura orientada a microserviços que será justificada a frente, e a arquitetura MTV utilizando *Django Rest Framework* e *Java Sprint Boot*.
 
