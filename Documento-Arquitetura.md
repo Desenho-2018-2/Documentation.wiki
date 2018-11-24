@@ -20,10 +20,23 @@
 |23/11/18|1.5|Adicionando novas referências|[Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
 |23/11/18|1.6|Adicionando diagrama de classes do Orders|[Mateus Nóbrega](https://github.com/mateusnr)|
 |23/11/18|1.7|Adicionando secção sobre nossos estilos arquiteturais| [Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
+|23/11/18|2.0|Formatando documento| [Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
+
 
 <br/>
 
-## 1: Introdução
+Sumário
+
+* [Introdução](#1)
+* [Estilos Arquiteturais](#2)
+* [Padrões de Projeto](#3)
+* [Requisitos e Restrições Arquiteturais](#4)
+* [Visões Arquiteturais](#5)
+   * [Visão de casos de uso](#5_1)
+   * [Visão lógica](#5_2)
+   * [Visão de desenvolvimento](#5_3)
+
+## 1: <a name="1">Introdução </a>
 ### 1.1	Finalidade
 Este documento visa apresentar uma visão geral da arquitetura que será usada no desenvolvimento do projeto PickEat e permite um maior entendimento do sistema do próprio, tal qual como irá se comportar e como irá se comunicar com as outras aplicações que compõem o projeto. Será possível, com este documento, entender a arquitetura do nosso sistema.
 
@@ -37,7 +50,7 @@ PickEat é um sistema desenvolvido para restaurantes, cujo objetivo é facilitar
 |MVC| Model View Controler|
 |MVT| Model View Template|
 
-## 2: Estilos arquiteturais
+## 2: <a name="2" > Estilos arquiteturais </a>
 
 Nosso projeto trabalhou com dois estilos arquiteturais, em um nível macro utilizamos a arquitetura orientada a microserviços que será justificada a frente, e a arquitetura MTV utilizando *Django Rest Framework* e *Java Sprint Boot*.
 
@@ -79,7 +92,7 @@ __T__: TEMPLATE. Assim como a View no [MVC](https://github.com/Desenho-2018-2/Do
 
 __V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ no [MVC](https://github.com/Desenho-2018-2/Documentation/wiki/Documento-Arquitetura#21-mvc), cujo objetivo é controlar o fluxo das informações. É responsável por implementar a lógica que auxliia a comunicação entra a Model e a Template.
 
-## 3: Padrões de Projeto
+## 3: <a name="3"> Padrões de Projeto </a>
 
 As tables abaixos apresentam os padrões arquiteturais que implementamos no projeto, alguns padrões como *decorator*, *adapters*, *mediadores*, etc; foram utilizados diretamente dos respectivos *frameworks*.
 
@@ -101,7 +114,7 @@ As tables abaixos apresentam os padrões arquiteturais que implementamos no proj
 |Polimorfismo|Uso de relações de classes pais e filhas com reaproveitamento por semelhança|
 |Alta coesão|Destinar responsabilidade única para cada classe e realizar isso de maneira satisfatória.|
 
-## 4: Requisitos e Restrições Arquiteturais
+## 4: <a name="4"> Requisitos e Restrições Arquiteturais </a>
 ### 4.1 Pickeat
 |Requisito|Ferramenta/Solução|
 |---------|------------------|
@@ -109,9 +122,9 @@ As tables abaixos apresentam os padrões arquiteturais que implementamos no proj
 |Framework|Django 2.1.2, Spring Boot|
 |Plataforma|Navegadores Google Chrome, Safari e Firefox|
 
-## Visões Arquiteturais
+## 5: <a name="5"> Visões Arquiteturais</a>
 ____
-## 1 - Visão de Casos de Usos
+## 5.1 - <a name="5_1"> Visão de Casos de Usos </a>
 
 <!-- Coloque os casos de uso -->
 ![Diagrama de Casos de Uso Versão 3](image/use_case_final.jpg)
@@ -119,9 +132,9 @@ ____
 - [Especificação de casos de uso](https://github.com/Desenho-2018-2/Documentation/wiki/Especificacao-de-caso-de-uso)
 - [Cenários](https://github.com/Desenho-2018-2/Documentation/wiki/scenario)
 
-## 2 - Visão lógica
+## 5.2 - <a name="5_2"> Visão lógica</a>
 
-### 2.1 Tasker
+### 5.2.1 Tasker
 
 O microserviço de gerenciamento de ordens nomeado de *Tasker* provê a implementação da fila de um restaurante bem como o serviço de notificação de pedidos prontos.
 
@@ -129,20 +142,20 @@ O **Tasker** é implementando utilizando o estilo arquitetural *MTV* no *framewo
 
 Este microserviço utiliza dos padrões arquiteturais *Template Method* e *State* para gerenciar a transição entre os pedidos bem como o padrão arquitetural *Observer* para realizar a notificação quando um pedido transita do estado *Cooking* para *Done*. Mais detalhes sobre a transição dos estados na fila está detalhado no *Diagrama de estados* do microserviço.
 
-#### 2.11 Diagrama de estados de uma Ordem da fila
+#### 5.2.1.1 Diagrama de estados de uma Ordem da fila
 
 ![Diagrama de Estados](image/tasker_architecture/state_diagram_tasker.png)
 
 
-#### 2.12 Diagrama de classes da camada de modelos
+#### 5.2.1.2 Diagrama de classes da camada de modelos
 
 ![Diagrama de classes da camada model](image/tasker_architecture/class_diagram_tasker_model.png)
 
-#### 2.13 Diagrama de classes da camada de visualização
+#### 5.2.1.3 Diagrama de classes da camada de visualização
 <!-- deixe esta tag assim, geralmente ninguém consegue ver o diagrama e dessa forma irá ocupar o máximo possível da tela -->
 ![Diagrama de classes da camada view](image/tasker_architecture/class_diagram_tasker_view.png)
 
-### 2.2 Menu
+### 5.2.2 Menu
 
 *Menu* apresenta dois microserviços: *menu-microservice-product* e *menu-microservice-product-type*. Ambos proveem a implementação de um cadastro de produtos e seus respectivos cardápios em um restaurante.
 
@@ -154,40 +167,40 @@ O product type é responsável pelo CRUD de tipos de produtos (suco, petiscos, r
 
 Há duas bibliotecas para utilizadas por esses micro-serviços, o standard logging que é responsável por todos os tipos de loggers e o handler exception pque trata de exceções customizadas.
 
-##### 2.2.1 Menu microservice product
+##### 5.2.2.1 Menu microservice product
 
-2. Diagrama de classe
+* Diagrama de classe
 
 ![Diagrama de classe product](image/menu/diagrama-classe-product.png)
 
-3. Diagrama de componente
+* Diagrama de componente
 
 ![Diagrama de component product](image/menu/product-modulo.png)
 
 
-##### 2.2.1 Menu microservice product type
+##### 5.2.2.2 Menu microservice product type
 
-2. Diagrama de classe
+Diagrama de classe
 
 ![Diagrama de classe product type](image/menu/diagrama-classe-product-type.png)
 
-3. Diagrama de componente
+* Diagrama de componente
 
 ![Diagrama de component product type](image/menu/product-type-modulo.png)
 
-##### 2.2.1 Handler exception
+##### 5.2.2.3 Handler exception
 
-1. Diagrama de classe
+* Diagrama de classe
 
 ![Diagrama de classe handler exception](image/menu/diagrama-classe-handler-exception.png)
 
-##### 2.2.1 Menu logger
+##### 5.2.2.4 Menu logger
 
-1. Diagrama de classe
+* Diagrama de classe
 
 ![Diagrama de classe logger](image/menu/diagrama-classe-logger.png)
 
-### 2.3 Orders
+### 5.2.3 Orders
 
 O *Orders* é responsável por gerenciar as comandas e todos os pedidos feitos dentro do estabelecimento. O mesmo faz comunicação com os outros microserviços existentes na aplicação (como o Tasker e o Product) para conseguir gerar pedidos e mandá-los para fila, por exemplo
 
@@ -195,28 +208,28 @@ O **Orders** é implementando utilizando o estilo arquitetural *MTV* no *framewo
 
 Esse microserviço faz uso do padrão arquitetural Adapter, com o intuito de permitir que um conjunto de itens pedidos pelo cliente (por exemplo: refrigerante e sanduíche) sejam registrados.
 
-1. Diagrama de classe
+* Diagrama de classe
 
 ![Diagrama de classe orders](image/order_class_diagram.png)
 
-## 3 - Visão de Desenvolvimento
+## 5.3 - <a name="5_3"> Visão de Desenvolvimento </a>
 
-### 3.1 - Diagrama de componentes
+### 5.3.1 - Diagrama de componentes
 <!-- Coloquem os diagramas de pacotes e aqui também se encaixa o diagrama de componente do sistema -->
 
 ![component_diagram](image/components_diagram.jpg)
 
-### 2.3 Diagrama de pacotes
+### 5.3.2 Diagrama de pacotes
 
-### 3.2.1 - Diagramas de pacotes: Tasker
+### 5.3.3 - Diagramas de pacotes: Tasker
 
 ![Tasker package](image/package_tasker.png)
 
-3.2.2 Diagrama de Pacote: Product Type
+### 5.3.4 Diagrama de Pacote: Product Type
 
 ![Diagrama de pacote product type](image/menu/diagrama-pacote-product-type.png)
 
-3.2.3 Diagrama de Pacote: Product
+### 5.3.5 Diagrama de Pacote: Product
 
 ![Diagrama de pacote product](image/menu/diagrama-pacote-product.png)
 
