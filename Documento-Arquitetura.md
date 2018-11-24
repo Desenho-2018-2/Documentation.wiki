@@ -16,18 +16,22 @@
 |23/11/18|1.3|Inserindo diagrama de componentes do sistema|[Cleber junior](https://github.com/cjjcastro)|
 |23/11/18|1.3|Inserindo diagrama de casos de uso|[Cleber junior](https://github.com/cjjcastro)|
 |23/11/18|1.3|Inserindo diagrama de pacotes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
+|23/11/18|1.4|Organizando diagramas de pacotes que deveriam estar na visão de desenvolvimento|[Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
+
 
 ## 1: Introdução
 ### 1.1	Finalidade
-Tal documento visa apresentar uma visão geral da arquitetura que será usada no desenvolvimento do projeto PickEat e permite um maior entendimento do sistema do próprio, tal qual como irá se comportar e como irá se comunicar com as outras aplicações que compõem o projeto. Será possível, com este documento, entender a arquitetura do nosso sistema.
+Este documento visa apresentar uma visão geral da arquitetura que será usada no desenvolvimento do projeto PickEat e permite um maior entendimento do sistema do próprio, tal qual como irá se comportar e como irá se comunicar com as outras aplicações que compõem o projeto. Será possível, com este documento, entender a arquitetura do nosso sistema.
 
 ### 1.2	Escopo
-PickEat é um sistema desenvolvido para restaurantes, cujo objetivo é facilitar o gerenciamento de comandas e cardpáios. Espera-se que, com o PickEat, gerenciar um estabelecimento se torne uma atividade mais fácil. Tal documento apresentará a parte arquitetural para o desenvolvimento do PickEat, com o objetivo de tornar claro as características do software.
+PickEat é um sistema desenvolvido para restaurantes, cujo objetivo é facilitar o gerenciamento de comandas e cardápios. Espera-se que, com o PickEat, gerenciar um estabelecimento se torne uma atividade mais fácil. Tal documento apresentará a parte arquitetural para o desenvolvimento do PickEat, com o objetivo de tornar claro as características do software.
 
 ### 1.3	Definições, acrônimos e abreviações
 |Abreviação|Definição|
 |-------|---------|
 |UnB|Universidade de Brasília|
+|MVC| Model View Controler|
+|MVT| Model View Template|
 
 ## 2: Estilo Arquitetural
 
@@ -131,10 +135,6 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 
 ##### 2.2.1 Menu microservice product
 
-1. Diagrama de Pacote
-
-![Diagrama de pacote product](image/menu/diagrama-pacote-product.png)
-
 2. Diagrama de classe
 
 ![Diagrama de classe product](image/menu/diagrama-classe-product.png)
@@ -145,10 +145,6 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 
 
 ##### 2.2.1 Menu microservice product type
-
-1. Diagrama de Pacote
-
-![Diagrama de pacote product type](image/menu/diagrama-pacote-product-type.png)
 
 2. Diagrama de classe
 
@@ -163,7 +159,6 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 1. Diagrama de classe
 
 ![Diagrama de classe handler exception](image/menu/diagrama-classe-handler-exception.png)
-
 
 ##### 2.2.1 Menu logger
 
@@ -180,9 +175,19 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 
 ![component_diagram](image/components_diagram.jpg)
 
-### 3.2 - Diagramas de pacotes
+### 2.3 Diagrama de pacotes
+
+### 3.2.1 - Diagramas de pacotes: Tasker
 
 ![Tasker package](image/package_tasker.png)
+
+3.2.2 Diagrama de Pacote: Product Type
+
+![Diagrama de pacote product type](image/menu/diagrama-pacote-product-type.png)
+
+3.2.3 Diagrama de Pacote: Product
+
+![Diagrama de pacote product](image/menu/diagrama-pacote-product.png)
 
 ### Referências
 ____________________
