@@ -18,7 +18,9 @@
 |23/11/18|1.3|Inserindo diagrama de pacotes do Tasker|[Felipe Borges](https://github.com/Bumbleblo)|
 |23/11/18|1.4|Organizando diagramas de pacotes que deveriam estar na visão de desenvolvimento|[Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
 |23/11/18|1.5|Adicionando novas referências|[Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
+|23/11/18|1.6|Adicionando diagrama de classes do Orders|[Mateus Nóbrega](https://github.com/mateusnr)|
 
+<br/>
 
 ## 1: Introdução
 ### 1.1	Finalidade
@@ -168,6 +170,10 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 ![Diagrama de classe logger](image/menu/diagrama-classe-logger.png)
 
 ### 3.3 Orders
+
+1. Diagrama de classe
+
+![Diagrama de classe orders](image/order_class_diagram.png)
 
 ## 3 - Visão de Desenvolvimento
 
