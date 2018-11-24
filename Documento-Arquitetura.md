@@ -169,7 +169,13 @@ Há duas bibliotecas para utilizadas por esses micro-serviços, o standard loggi
 
 ![Diagrama de classe logger](image/menu/diagrama-classe-logger.png)
 
-### 3.3 Orders
+### 2.3 Orders
+
+O *Orders* é responsável por gerenciar as comandas e todos os pedidos feitos dentro do estabelecimento. O mesmo faz comunicação com os outros microserviços existentes na aplicação (como o Tasker e o Product) para conseguir gerar pedidos e mandá-los para fila, por exemplo
+
+O **Orders** é implementando utilizando o estilo arquitetural *MTV* no *framework* django_restful. Como estamos falando de uma *REST API*, o **Tasker** não possui a camada de *Template*.
+
+Esse microserviço faz uso do padrão arquitetural Adapter, com o intuito de permitir que um conjunto de itens pedidos pelo cliente (por exemplo: refrigerante e sanduíche) sejam registrados. 
 
 1. Diagrama de classe
 
