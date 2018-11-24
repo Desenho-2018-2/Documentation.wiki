@@ -231,6 +231,4 @@ ____________________
 
 * KRUCHTEN, Philippe B. The 4+ 1 view model of architecture. IEEE software, v. 12, n. 6, p. 42-50, 1995.
 
-FAKHROUTDINOV, Kirill. UML Diagrams, Components. Disponível em: https://www.uml-diagrams.org/. Acesso em: 23/11/2018
-
-com autor: SOBRENOME, Nome. Título da matéria. Nome do jornal, cidade de publicação, dia, mês e ano. Seção (se houver). Disponível em: <URL>. Acesso em: dia, mês e ano.
+* FAKHROUTDINOV, Kirill. UML Diagrams, Components. Disponível em: https://www.uml-diagrams.org/. Acesso em: 23/11/2018
