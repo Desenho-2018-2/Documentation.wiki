@@ -36,17 +36,31 @@ PickEat é um sistema desenvolvido para restaurantes, cujo objetivo é facilitar
 |MVC| Model View Controler|
 |MVT| Model View Template|
 
-## 2: Estilo Arquitetural
+## 2: Estilos arquiteturais
 
-Foi adotada a arquitetura de software distribuída, utilizando o conceito de microservices. Nos sistemas distribuídos o software de sistema é executado em um grupo de processadores fracamente integrados, que cooperam entre si conectados por uma rede.
+Nosso projeto trabalhou com dois estilos arquiteturais, em um nível macro utilizamos a arquitetura orientada a microserviços que será justificada a frente, e a arquitetura MTV utilizando *Django Rest Framework* e *Java Sprint Boot*.
+
+### 2.1 Microservices.
+
+Nosso sistema foi modelado utilizando a orientação a microserviços, a escolha desse sistema se deu por conta da reusabilidade que este tipo de arquitetura provêm. A modelagem final contava com três microserviços que realizavam a sua comunicação via *API* *REST* além de ficarem idependentemente empacotados utilizando o *Docker*.
+
+Os três microserviços e seus respectivos repositório são:
+
+* [Tasker](https://github.com/Desenho-2018-2/Tasker), um gerenciador de comandas que é responsável pela interação gaçom/cozinha e realiza notificações de pedidos prontos bem como a organização das filas.
+* [Menu](https://github.com/Desenho-2018-2/Menu), um serviço de cardapio responsável por fornercer os items do cardápio.
+* [Orders](https://github.com/Desenho-2018-2/Orders), realiza a integração da fila com o menu. Esse microserviço é a concretizaçao do auto **Garçom** especificado em nossos requisitos.
+
+### 2.2 MTV
 
 PickEat será desenvolvido através da arquitetura padrão da framework Python Django, a qual está baseada no conceito MVC (__Model__, __View__ & __Controller__). Por se tratar de uma aplicação web, PickEat irá se integrar facilmente com a arquitetura padrão do Django, no qual utiliza o conceito de MVC adaptando o mesmo para um padrão conhecido como MTV (__Model__ __Template__ & __View__).
 
 Alguns microserviços do software serão desenvolvidos utlizando a framework Spring Boot, a qual é baseada no conceito de MVC (__Model__, __View__ & __Controller__), porém, diferindo do Django, não está adaptada para nenhum outro tipo de conceito.
 
-### 2.1 MVC
+#### 2.2.1 Análise MTV vs MVC
 
-<img src="image/mvc.png" width="500px">
+##### MVC
+
+<img src="image/mvc.png" width="300px">
 
 __M__: MODEL. Representa as entidades do sistema; ou seja, é a maneira na qual os dados serão persistidos no banco.
 
@@ -54,9 +68,9 @@ __V__: VIEW. Parte responsável pela apresentação dos dados aos usuários do s
 
 __C__: CONTROLLER. Responsável por controlar o fluxo de informações entre a camada Model e View. Através da Controller, as requisições são tratadas, facilitando a comunicação entre ambas.
 
-### 2.2 MTV
+##### MTV
 
-<img src="image/mtv.png" width="500px">
+<img src="image/mtv.png" width="300px">
 
 __M__: MODEL. Representa as entidades do sistema; ou seja, é a maneira na qual os dados serão persistidos no banco.
 
@@ -65,6 +79,9 @@ __T__: TEMPLATE. Assim como a View no [MVC](https://github.com/Desenho-2018-2/Do
 __V__:  VIEW. A View no MTV exerce a mesma funcionalidade que a __Controller__ no [MVC](https://github.com/Desenho-2018-2/Documentation/wiki/Documento-Arquitetura#21-mvc), cujo objetivo é controlar o fluxo das informações. É responsável por implementar a lógica que auxliia a comunicação entra a Model e a Template.
 
 ## 3: Padrões de Projeto
+
+As tables abaixos apresentam os padrões arquiteturais que implementamos no projeto, alguns padrões como *decorator*, *adapters*, *mediadores*, etc; foram utilizados diretamente dos respectivos *frameworks*.
+
 ### 3.1 Padrões de Projeto
 |Padrão GOFs|Forma Aplicada|Repositório Aplicado|Aplicação|
 |-----------|--------------|---------------|----|
@@ -175,7 +192,7 @@ O *Orders* é responsável por gerenciar as comandas e todos os pedidos feitos d
 
 O **Orders** é implementando utilizando o estilo arquitetural *MTV* no *framework* django_restful. Como estamos falando de uma *REST API*, o **Tasker** não possui a camada de *Template*.
 
-Esse microserviço faz uso do padrão arquitetural Adapter, com o intuito de permitir que um conjunto de itens pedidos pelo cliente (por exemplo: refrigerante e sanduíche) sejam registrados. 
+Esse microserviço faz uso do padrão arquitetural Adapter, com o intuito de permitir que um conjunto de itens pedidos pelo cliente (por exemplo: refrigerante e sanduíche) sejam registrados.
 
 1. Diagrama de classe
 
@@ -213,6 +230,6 @@ ____________________
 
 * KRUCHTEN, Philippe B. The 4+ 1 view model of architecture. IEEE software, v. 12, n. 6, p. 42-50, 1995.
 
-FAKHROUTDINOV, Kirill. UML Diagrams, Components. Disponível em: https://www.uml-diagrams.org/. Acesso em: 23/11/2018 
+FAKHROUTDINOV, Kirill. UML Diagrams, Components. Disponível em: https://www.uml-diagrams.org/. Acesso em: 23/11/2018
 
 com autor: SOBRENOME, Nome. Título da matéria. Nome do jornal, cidade de publicação, dia, mês e ano. Seção (se houver). Disponível em: <URL>. Acesso em: dia, mês e ano.
