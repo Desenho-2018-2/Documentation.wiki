@@ -39,11 +39,11 @@ ________
 
 * [[Documento de Arquitetura | Documento-Arquitetura]]
 
-## [[Dinâmica IV | Dinamica-IV]]
+## Dinâmica IV 
 
 * [[Design Patterns | Design-Patterns]]
 
-## [[Dinâmica V | Dinamica-V ]]
+## Dinâmica V
 
 ## Planejamento das Sprints
 
