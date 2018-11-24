@@ -19,6 +19,7 @@
 |23/11/18|1.4|Organizando diagramas de pacotes que deveriam estar na visão de desenvolvimento|[Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
 |23/11/18|1.5|Adicionando novas referências|[Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
 |23/11/18|1.6|Adicionando diagrama de classes do Orders|[Mateus Nóbrega](https://github.com/mateusnr)|
+|23/11/18|1.7|Adicionando secção sobre nossos estilos arquiteturais| [Felipe Borges](https://github.com/Bumbleblo) e [Cleber junior](https://github.com/cjjcastro)|
 
 <br/>
 
