@@ -72,3 +72,16 @@ O padrão de projeto Template descreve uma ordem de execução de diversos méto
 O Padrão de Projeto Facade oculta toda a complexidade de uma ou mais classes através de uma Facade (Fachada). A intenção desse Padrão de Projeto é simplificar uma interface. 
 
 As controllers dos micro-serviços no repositório Menu funcionam como uma fachada. Elas recebem uma requisição HTTP e enviam a mensagem para um serviço que irá executar toda a complexidade da ação e as regras de negócio.
+
+### 2.6 State e Template Method
+
+#### 2.6.1 Forma original
+![state](image/state.gif)
+
+O padrão state permite que um objeto altere o seu comportamento quando o seu estado interno muda. O objeto parecerá ter mudado de classe.
+
+#### 2.6.2 Forma aplicada
+
+![state_template](image/state_template.png)
+
+O padrão state foi utilizado no microserviço Tasker para executar ações expecíficas que um pedido pode ter a depender do seu estado atual e pode ser encontrada [aqui](https://github.com/Desenho-2018-2/Tasker/blob/devel/tasker/Orders/views/state.py).
